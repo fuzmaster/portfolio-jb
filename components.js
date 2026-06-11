@@ -51,7 +51,7 @@ class SiteNav extends HTMLElement {
           <ul class="nav-links" id="nav-links">
             ${linkMarkup}
             ${socialMarkup}
-            <li><a class="resume-btn" href="Resume.pdf" download>Resume</a></li>
+            <li><a class="resume-btn" href="Resume.pdf" download>R&eacute;sum&eacute;</a></li>
           </ul>
         </div>
       </header>

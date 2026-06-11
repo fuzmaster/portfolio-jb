@@ -1,2 +1,8 @@
 images/Extra/photostoreview-04.mp4
 .vercel
+
+# Claude Code local artifacts and worktrees (never deploy / never track)
+.claude/worktrees/
+.claude/tmp/
+.claude/*.txt
+.claude/extract_pdf.py

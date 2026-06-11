@@ -4,7 +4,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initVideoModal();
   initHeroSlider();
   initLatestActivity();
-  initContactForm();
 });
 
 function initMobileMenu() {
@@ -289,62 +288,5 @@ function capitalize(value) {
   return text ? `${text.charAt(0).toUpperCase()}${text.slice(1)}` : '';
 }
 
-function initContactForm() {
-  const form = document.getElementById('contact-form');
-
-  if (!form) {
-    return;
-  }
-
-  const feedback = document.getElementById('form-feedback');
-  const submitButton = form.querySelector('button[type="submit"]');
-
-  const setFeedback = (message, state = '') => {
-    if (!feedback) {
-      return;
-    }
-
-    feedback.textContent = message;
-    feedback.className = `form-feedback ${state}`.trim();
-  };
-
-  form.addEventListener('submit', async (event) => {
-    event.preventDefault();
-
-    if (!form.reportValidity()) {
-      setFeedback('Please complete the required fields.', 'error');
-      return;
-    }
-
-    const formData = new FormData(form);
-    const payload = {
-      name: String(formData.get('name') || '').trim(),
-      email: String(formData.get('email') || '').trim(),
-      message: String(formData.get('message') || '').trim(),
-      company: String(formData.get('company') || '').trim(),
-    };
-
-    submitButton?.setAttribute('disabled', 'true');
-    setFeedback('Sending...', 'pending');
-
-    try {
-      const response = await fetch(form.action, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
-      const result = await response.json().catch(() => ({}));
-
-      if (!response.ok || !result.ok) {
-        throw new Error(result.error || 'Message failed to send.');
-      }
-
-      form.reset();
-      setFeedback('Thanks. Your message was sent.', 'success');
-    } catch (error) {
-      setFeedback(error.message || 'Message failed to send. Please try again.', 'error');
-    } finally {
-      submitButton?.removeAttribute('disabled');
-    }
-  });
-}
+// Contact form removed intentionally. The previous endpoint returned fake success
+// without sending email, so contact is now a direct mailto link. See CONTACT_SETUP.md.

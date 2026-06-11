@@ -102,7 +102,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
 
 /* ─── BTN ───────────────────────────────────────────── */
 .btn {
-  display: inline-block; padding: 0.75rem 1.5rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0.75rem 1.5rem;
   font-family: var(--mono); font-size: 0.7rem; font-weight: 600;
   letter-spacing: 0.12em; text-transform: uppercase;
   border-radius: 4px; cursor: pointer;
@@ -671,6 +672,13 @@ video.hero-showcase-img { height: 100%; }
 .cta-eyebrow { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.12em; color: var(--cyan-label); }
 .cta-body-text { font-size: 0.9rem; color: var(--text-mid); line-height: 1.75; }
 .cta-actions { display: flex; flex-direction: column; gap: 0.75rem; }
+.executive-brief .cta-actions {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
 .cta-primary-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
   border: 1px solid var(--cyan); color: var(--bg); background: var(--cyan);
@@ -2167,6 +2175,12 @@ button:focus-visible,
     radial-gradient(circle at 80% 12%, rgba(254,110,0,0.2), transparent 30%);
 }
 
+.hero-section .hero-grid {
+  width: 90%;
+  max-width: var(--max-w);
+  margin-inline: auto;
+}
+
 .hero-bg-video {
   opacity: 0.11;
   filter: blur(10px) saturate(0.8);
@@ -2195,6 +2209,48 @@ button:focus-visible,
   border: 1px solid rgba(254,110,0,0.22);
   background: rgba(8,9,12,0.86);
   box-shadow: 0 24px 60px rgba(0,0,0,0.42), 0 0 0 1px rgba(255,255,255,0.05);
+}
+
+/* ─── CAPABILITIES CHIP LIST ─────────────────────────── */
+.capabilities-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 2rem;
+  padding: 0;
+}
+
+.capabilities-list li {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--command-border);
+  border-radius: 999px;
+  background: var(--command-surface);
+  color: var(--command-text);
+}
+
+/* ─── HERO SHOWREEL (real video proof) ───────────────── */
+.hero-reel {
+  margin: 0;
+  width: 100%;
+}
+
+.hero-reel-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  background: #08090c;
+  object-fit: cover;
+  border: 1px solid rgba(254,110,0,0.26);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.42), 0 0 0 1px rgba(255,255,255,0.05);
+}
+
+.hero-reel .media-caption {
+  color: rgba(248,245,240,0.74);
 }
 
 .hero .btn-secondary {
@@ -2364,6 +2420,36 @@ button:focus-visible,
   background: rgba(37,99,235,0.07);
 }
 
+/* Quiet status for experiments and in-progress case studies — low visual weight */
+.project-status--quiet {
+  border-color: rgba(66,61,56,0.12);
+  color: rgba(121,112,103,0.85);
+  background: transparent;
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+/* Experiments group: dialed back so unfinished work reads as secondary */
+.lab-section--experiments {
+  opacity: 0.92;
+}
+
+.lab-section--experiments .lab-section-heading h2 {
+  color: var(--command-muted);
+}
+
+.lab-card--quiet,
+.lab-card--casestudy {
+  background: var(--command-surface);
+  border-style: dashed;
+  box-shadow: none;
+}
+
+.lab-card--quiet .lab-card-tag,
+.lab-card--casestudy .lab-card-tag {
+  color: var(--command-muted);
+}
+
 .activity-item {
   border-top-color: var(--command-border);
 }
@@ -2381,6 +2467,33 @@ button:focus-visible,
 .testimonial-text,
 .testimonial-author-name {
   color: var(--command-text);
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.contact-email-line {
+  font-size: 0.95rem;
+  color: var(--command-muted);
+}
+
+.contact-email-link {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  color: var(--command-orange);
+  border-bottom: 1px solid rgba(254,110,0,0.4);
+  padding-bottom: 1px;
+}
+
+.contact-email-link:hover,
+.contact-email-link:focus-visible {
+  color: var(--command-orange-deep);
+  border-bottom-color: var(--command-orange-deep);
 }
 
 .contact-form input,
@@ -2470,6 +2583,36 @@ button:focus-visible,
     width: 92%;
     padding: 1.25rem;
     border-radius: 12px;
+  }
+
+  .hero-section .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .hero-copy,
+  .hero p,
+  .hero-proof-rail {
+    max-width: 100%;
+  }
+
+  .hero p {
+    max-width: 31ch;
+  }
+
+  .hero-proof-rail span {
+    max-width: 28ch;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    text-align: center;
   }
 
   .hero-proof-rail,
