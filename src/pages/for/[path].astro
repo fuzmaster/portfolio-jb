@@ -1,0 +1,63 @@
+---
+import Base from '../../layouts/Base.astro';
+import WorkItem from '../../components/WorkItem.astro';
+import Contact from '../../components/Contact.astro';
+import { getCollection } from 'astro:content';
+import { PATHS, type PathInfo } from '../../data/paths';
+
+export function getStaticPaths() {
+  return PATHS.map((p) => ({ params: { path: p.key }, props: { info: p } }));
+}
+const { info } = Astro.props as { info: PathInfo };
+const work = (await getCollection('work', (e) => e.data.kind === 'case' && e.data.paths.includes(info.key)))
+  .sort((a, b) => a.data.order - b.data.order);
+const tools = info.key === 'business' ? [] : (await getCollection('work', (e) => e.data.kind === 'tool' && e.data.paths.includes(info.key)))
+  .sort((a, b) => a.data.order - b.data.order);
+const others = PATHS.filter((p) => p.key !== info.key);
+---
+<Base title={`${info.title} · Jacob Britten`} description={info.lead} current={info.key}>
+  <section class="page-intro">
+    <div class="wrap narrow">
+      <p class="eyebrow"><span aria-hidden="true">{info.num}</span> For {info.title.toLowerCase()}</p>
+      <h1>{info.h1}</h1>
+      <p class="lead">{info.lead}</p>
+      <p class="actions">
+        <a class="btn btn--primary" href="#contact">Get in touch</a>
+        <a class="btn" href="/Resume.pdf">Résumé (PDF)</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="bring-title">
+    <div class="wrap">
+      <h2 id="bring-title" class="section-title">What I'd bring</h2>
+      <ol class="points">
+        {info.points.map((pt) => (
+          <li>
+            <h3>{pt.h}</h3>
+            <p>{pt.p}</p>
+            <a href={pt.href}>{pt.linkLabel}</a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="proof-title">
+    <div class="wrap">
+      <h2 id="proof-title" class="section-title">The work behind it</h2>
+      <div class="work-list">
+        {work.map((e) => <WorkItem entry={e} />)}
+      </div>
+      {tools.length > 0 && (
+        <p class="more-line">Plus {tools.length} tools I built for post-production: <a href="/work#tools">see the tools</a>.</p>
+      )}
+    </div>
+  </section>
+
+  <Contact heading={info.cta} subject={info.subject} />
+
+  <nav class="wrap other-paths" aria-label="Other pages">
+    {others.map((p) => <a href={`/for/${p.key}`}>{p.card} →</a>)}
+  </nav>
+</Base>

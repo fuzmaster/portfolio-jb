@@ -1,0 +1,29 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props { entry: CollectionEntry<'work'>; level?: 'h2' | 'h3'; }
+const { entry, level = 'h3' } = Astro.props;
+const d = entry.data;
+const hasPage = Boolean(entry.body && entry.body.trim());
+const pageHref = `/work/${entry.id}`;
+const tall = d.images[0].h > d.images[0].w;
+const Heading = level;
+---
+<article class:list={['work-item', { 'work-item--tall': tall }]} id={entry.id}>
+  <div class:list={['work-item__media', { duo: d.images.length > 1 }]}>
+    {d.images.map((img) => (
+      <img src={img.src} alt={img.alt} width={img.w} height={img.h} loading="lazy" decoding="async" />
+    ))}
+  </div>
+  <div class="work-item__body">
+    <p class="slate">{d.fact}</p>
+    <Heading>{hasPage ? <a href={pageHref}>{d.title}</a> : d.title}</Heading>
+    <p>{d.summary}</p>
+    {d.role && <p class="role">{d.role}</p>}
+    {(hasPage || d.links.length > 0) && (
+      <p class="links">
+        {hasPage && <a href={pageHref}>Read the case study</a>}
+        {d.links.map((l) => <a href={l.href} rel="noopener noreferrer">{l.label}</a>)}
+      </p>
+    )}
+  </div>
+</article>

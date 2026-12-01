@@ -1,0 +1,15 @@
+---
+import { EMAIL, mailto } from '../data/paths';
+interface Props { heading: string; subject: string; note?: string; }
+const { heading, subject, note } = Astro.props;
+---
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap narrow">
+    <h2 id="contact-title">{heading}</h2>
+    {note && <p>{note}</p>}
+    <p class="actions">
+      <a class="btn btn--primary" href={mailto(subject)}>{EMAIL}</a>
+      <a class="btn" href="/Resume.pdf">Résumé (PDF)</a>
+    </p>
+  </div>
+</section>

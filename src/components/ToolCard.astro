@@ -1,0 +1,13 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props { entry: CollectionEntry<'work'>; }
+const { entry } = Astro.props;
+const d = entry.data;
+---
+<article class="tool" id={entry.id}>
+  <img src={d.images[0].src} alt={d.images[0].alt} width={d.images[0].w} height={d.images[0].h} loading="lazy" decoding="async" />
+  <p class="slate">{d.status}</p>
+  <h3>{d.title}</h3>
+  <p>{d.summary}</p>
+  {d.links.length > 0 && <p class="links">{d.links.map((l) => <a href={l.href} rel="noopener noreferrer">{l.label}</a>)}</p>}
+</article>

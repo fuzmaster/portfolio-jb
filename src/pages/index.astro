@@ -1,0 +1,105 @@
+---
+import Base from '../layouts/Base.astro';
+import WorkItem from '../components/WorkItem.astro';
+import Testimonials from '../components/Testimonials.astro';
+import Contact from '../components/Contact.astro';
+import { getCollection } from 'astro:content';
+import { PATHS } from '../data/paths';
+
+const featured = (await getCollection('work', (e) => e.data.kind === 'case' && e.data.featured))
+  .sort((a, b) => a.data.order - b.data.order);
+---
+<Base
+  title="Jacob Britten · Producer and creative technologist"
+  description="Jacob Britten produces podcasts and video, and builds the templates, training, and tools that take repeat work off a team."
+  current="home"
+>
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow">Jacob Britten · Producer and creative technologist</p>
+        <h1>I make podcasts and videos. I build tools for the work I keep doing by hand.</h1>
+        <p class="lead">
+          I edit episodes and short clips, shoot and switch multi-camera shows, add captions and
+          motion graphics, and write tools for jobs like subtitle cleanup and finding clips in a transcript.
+        </p>
+      </div>
+      <figure class="reel">
+        <video controls playsinline preload="none" poster="/images/web/showreel-poster.jpg" width="1400" height="862" aria-label="Production showreel">
+          <source src="/video/showreel.mp4" type="video/mp4" />
+        </video>
+        <figcaption>Showreel: podcast edits, social clips, motion graphics, and captions.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="paths" aria-labelledby="paths-title">
+    <div class="wrap">
+      <h2 id="paths-title" class="section-title">Start with what you're here for</h2>
+      <ul class="path-list">
+        {PATHS.map((p) => (
+          <li>
+            <a class="path-card" href={`/for/${p.key}`}>
+              <span class="path-card__num" aria-hidden="true">{p.num}</span>
+              <span class="path-card__title">{p.card}</span>
+              <span class="path-card__note">{p.cardNote}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Numbers">
+    <div class="wrap">
+      <dl class="stats">
+        <div><dt>664K+</dt><dd>lifetime views on Arcane Broadcast, my Commander channel (Nov 25, 2026)</dd></div>
+        <div><dt>80+</dt><dd>High Functioning podcast episodes I've supported in production</dd></div>
+        <div><dt>30+</dt><dd>After Effects templates I built so a real estate team's videos matched</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-title" class="section-title">Selected work</h2>
+        <a href="/work">All work and tools</a>
+      </div>
+      <div class="work-list">
+        {featured.map((e) => <WorkItem entry={e} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <img src="/images/Extra/Profile2.jpg" alt="Jacob Britten" width="600" height="750" loading="lazy" decoding="async" />
+      <div class="prose">
+        <h2 id="about-title">My work starts on set and in the edit. The tools come from the problems I hit there.</h2>
+        <p>
+          I've edited podcast episodes, cut social clips, switched live shows, and built motion
+          graphics libraries. Subtitle cleanup, clip selection, and branded reels kept taking the same
+          steps, so I built tools for those parts. I still review every cut before it posts.
+        </p>
+        <p>
+          When I build a tool, I start with the step that keeps stalling, write down the inputs and the
+          output I expect, prototype it with AI, then fix the data handling and edge cases by hand and test
+          it on real files.
+        </p>
+        <p class="muted">
+          Premiere Pro, After Effects, Blackmagic and ATEM, DJI drones (FAA Part 107), React, Remotion,
+          TypeScript, Node.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <Testimonials />
+
+  <Contact
+    heading="Tell me what you're hiring for or what you need made."
+    subject="Hello from jacobbritten.com"
+    note="I'm open to enablement, creative operations, producer, and multimedia roles, and to project work for local businesses."
+  />
+</Base>

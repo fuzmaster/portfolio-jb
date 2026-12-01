@@ -1,0 +1,21 @@
+---
+// Quotes are word for word from the people named. Never edit or "humanize" them.
+const quotes = [
+  { q: "Jacob has a passion for making projects seamless and creating workflows to make everyone's lives easier... He handles large amounts of projects at once with ease and can easily take on new tasks.", name: 'Brandon Farrell', org: 'Lamacchia Realty, Inc.' },
+  { q: 'He works so quickly and adds his own touch to his work so not only do you get it done fast you also get it done better than you could have imagined. I highly recommend Jacob.', name: 'Lindsay Favazza', org: 'VP of Marketing, Lamacchia Realty' },
+  { q: "Jacob did a fabulous job without any direction or input from me. I trust he knows his discipline and doesn't need me breathing down his neck. Highly recommended.", name: 'Gary Kelley', org: 'Broker/Owner, Residential Real Estate' },
+];
+---
+<section class="section" aria-labelledby="quotes-title">
+  <div class="wrap">
+    <h2 id="quotes-title" class="section-title">What clients say</h2>
+    <div class="quotes">
+      {quotes.map((x) => (
+        <blockquote>
+          <p>“{x.q}”</p>
+          <footer>{x.name} <span>{x.org}</span></footer>
+        </blockquote>
+      ))}
+    </div>
+  </div>
+</section>

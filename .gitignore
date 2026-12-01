@@ -1,8 +1,21 @@
 images/Extra/photostoreview-04.mp4
 .vercel
 
+# Local API credentials
+.env
+.env.*
+!.env.example
+
 # Claude Code local artifacts and worktrees (never deploy / never track)
 .claude/worktrees/
 .claude/tmp/
 .claude/*.txt
 .claude/extract_pdf.py
+
+# Private job-search material (resumes, trackers, notes) - never commit or deploy
+job-search/
+
+# Astro
+node_modules/
+dist/
+.astro/

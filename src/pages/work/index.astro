@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import WorkItem from '../../components/WorkItem.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import Contact from '../../components/Contact.astro';
+import { getCollection } from 'astro:content';
+
+const all = await getCollection('work');
+const cases = all.filter((e) => e.data.kind === 'case').sort((a, b) => a.data.order - b.data.order);
+const tools = all.filter((e) => e.data.kind === 'tool').sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="Work · Jacob Britten" description="Podcast production, video, motion graphics, training, drone work, and the tools Jacob Britten built to speed up post." current="work">
+  <section class="page-intro">
+    <div class="wrap narrow">
+      <h1>Work</h1>
+      <p class="lead">
+        I run a Commander YouTube channel, produce podcasts and social video, and have built a live
+        studio, a training program, and a template library for a real estate team.
+      </p>
+    </div>
+  </section>
+  <section class="section" aria-label="Case studies">
+    <div class="wrap work-list">
+      {cases.map((e) => <WorkItem entry={e} level="h2" />)}
+    </div>
+  </section>
+  <section class="section" id="tools" aria-labelledby="tools-title">
+    <div class="wrap">
+      <h2 id="tools-title" class="section-title">Tools I built to speed up post</h2>
+      <div class="tools">
+        {tools.map((e) => <ToolCard entry={e} />)}
+      </div>
+    </div>
+  </section>
+  <Contact heading="Tell me what you're hiring for or what you need made." subject="Hello from jacobbritten.com" />
+</Base>

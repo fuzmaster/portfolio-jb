@@ -1,0 +1,12 @@
+{
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/work.html", "destination": "/work", "permanent": true },
+    { "source": "/mtg-reels.html", "destination": "/work/arcane-broadcast", "permanent": true },
+    { "source": "/mtg-reels", "destination": "/work/arcane-broadcast", "permanent": true },
+    { "source": "/lab.html", "destination": "/work", "permanent": true },
+    { "source": "/lab", "destination": "/work", "permanent": true },
+    { "source": "/projects.html", "destination": "/work", "permanent": true },
+    { "source": "/projects", "destination": "/work", "permanent": true }
+  ]
+}

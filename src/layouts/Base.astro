@@ -1,0 +1,66 @@
+---
+import '../styles/site.css';
+
+interface Props {
+  title: string;
+  description: string;
+  current?: 'home' | 'work' | 'teams' | 'media' | 'business';
+  ogImage?: string;
+}
+const { title, description, current, ogImage = '/images/web/og-home.jpg' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const og = new URL(ogImage, Astro.site);
+const nav = [
+  { href: '/work', label: 'Work', key: 'work' },
+  { href: '/#about', label: 'About' },
+  { href: '/#contact', label: 'Contact' },
+  { href: '/Resume.pdf', label: 'Résumé' },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={og} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#151411" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23151411' width='100' height='100' rx='12'/><text x='50' y='56' font-family='Arial' font-size='60' fill='%23f2eee7' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>J</text></svg>" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a href="/" class="site-name" aria-current={current === 'home' ? 'page' : undefined}>Jacob Britten</a>
+        <nav class="site-links" aria-label="Main">
+          {nav.map((l) => <a href={l.href} aria-current={l.key && l.key === current ? 'page' : undefined}>{l.label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Jacob Britten · Producer and creative technologist · Massachusetts</p>
+        <nav aria-label="Footer">
+          <a href="/for/teams">For teams</a>
+          <a href="/for/media">For media</a>
+          <a href="/for/business">For businesses</a>
+          <a href="https://www.linkedin.com/in/jacob-britten-a3b52026/" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/fuzmaster" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

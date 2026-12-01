@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import Contact from '../../components/Contact.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('work', (e) => Boolean(e.body && e.body.trim()));
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+---
+<Base title={`${d.title} · Jacob Britten`} description={d.summary} current="work" ogImage={entry.id === 'arcane-broadcast' ? '/images/web/og-arcane.jpg' : undefined}>
+  <article class="case">
+    <header class="page-intro">
+      <div class="wrap narrow">
+        <p class="eyebrow"><a href="/work">Work</a> / Case study</p>
+        <h1>{d.title}</h1>
+        <p class="lead">{d.summary}</p>
+        <p class="slate">{d.fact}</p>
+        {d.links.length > 0 && <p class="actions">{d.links.map((l, i) => <a class:list={['btn', { 'btn--primary': i === 0 }]} href={l.href} rel="noopener noreferrer">{l.label}</a>)}</p>}
+      </div>
+    </header>
+    <div class="wrap narrow prose case-body">
+      <Content />
+    </div>
+  </article>
+  <Contact heading="Email me about producer, multimedia, or creative technologist roles." subject={`About ${d.title}`} />
+</Base>
