@@ -14,19 +14,19 @@
     <meta property="og:url" content="https://jacobbritten.com/" />
     <meta property="og:site_name" content="Jacob Britten" />
     <meta property="og:title" content="Jacob Britten | Video Editor &amp; Motion Designer" />
-    <meta property="og:description" content="Short-form, podcast and motion systems. Watch the show reel." />
+    <meta property="og:description" content="Short-form, podcast and motion work for small teams. Watch the show reel." />
     <meta property="og:image" content="https://jacobbritten.com/images/og-reel.jpg" />
     <meta property="og:image:alt" content="Jacob Britten, Video Editor and Motion Designer. Show reel title card on a dark background." />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Jacob Britten | Video Editor &amp; Motion Designer" />
-    <meta name="twitter:description" content="Short-form, podcast and motion systems. Watch the show reel." />
+    <meta name="twitter:description" content="Short-form, podcast and motion work for small teams. Watch the show reel." />
     <meta name="twitter:image" content="https://jacobbritten.com/images/og-reel.jpg" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Instrument+Serif&display=swap"
       rel="stylesheet"
     />
 
@@ -77,155 +77,141 @@
     <main id="main">
       <!-- HERO. The show reel path lives in ONE place: the href on #play-reel.
            Swap the file there (or overwrite video/reel.mp4) when reel v3 is ready. -->
-      <section class="reel-hero" aria-labelledby="home-title">
-        <div class="reel-hero__media" aria-hidden="true">
-          <video
-            class="reel-hero__loop"
-            src="video/reel-loop.mp4"
-            poster="images/work-stills/reel-poster.jpg"
-            muted
-            loop
-            playsinline
-            autoplay
-            preload="metadata"
-          ></video>
-          <div class="reel-hero__shade"></div>
-        </div>
-
-        <div class="container reel-hero__inner">
-          <p class="reel-hero__eyebrow">Show reel 2026 · Boston area</p>
-          <h1 id="home-title" class="reel-hero__name">Jacob Britten<span>.</span></h1>
-          <p class="reel-hero__role">Video Editor &amp; Motion Designer</p>
-          <p class="reel-hero__line">
-            I cut short-form, edit podcasts and build motion systems that help a small team ship more video.
+      <section class="hero-bay" aria-labelledby="home-title">
+        <div class="hero-bay__copy">
+          <h1 id="home-title" class="hero-bay__title">I cut video<br /> people finish</h1>
+          <p class="hero-bay__lede">
+            Jacob Britten, video editor and motion designer in Boston. Short-form for two physician-led wellness brands, the High Functioning podcast, and my own channels.
           </p>
-
-          <div class="reel-hero__actions">
-            <a
-              class="btn btn-primary btn-play"
-              id="play-reel"
-              href="video/reel.mp4"
-              data-reel-duration="1:15"
-            >
-              <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>
+          <div class="hero-bay__actions">
+            <a class="btn btn-primary btn-play" id="play-reel" href="video/reel.mp4" data-reel-duration="1:15">
+              <span class="btn-play__dot" aria-hidden="true"></span>
               Play show reel <span class="btn-play__time">1:15</span>
             </a>
             <a class="btn btn-secondary" href="#work">Selected work</a>
-            <a class="btn btn-secondary" href="resume.html">Résumé</a>
           </div>
-
-          <ul class="reel-hero__proof" aria-label="Highlights">
-            <li><strong>2.7M</strong> plays on my top short-form reel</li>
-            <li><strong>80+</strong> episodes in the podcast I produce and edit</li>
-            <li><strong>761</strong> exports from one template system</li>
-          </ul>
+          <dl class="hero-bay__figures">
+            <div><dt>Plays, top short-form reel</dt><dd>2.7M</dd></div>
+            <div><dt>Podcast episodes edited</dt><dd>80+</dd></div>
+            <div><dt>Exports from one template</dt><dd>761</dd></div>
+          </dl>
         </div>
+
+        <figure class="hero-bay__plate grain">
+          <video
+            class="hero-bay__loop"
+            src="video/hero-aerial.mp4"
+            poster="images/hero-aerial-poster.jpg"
+            muted loop playsinline autoplay preload="auto"
+            aria-hidden="true"
+          ></video>
+          <figcaption class="hero-bay__slate">
+            <span class="slate slate--live">DJI_0358 · aerial plate · <span id="hero-tc">01:00:00:00</span></span>
+          </figcaption>
+        </figure>
       </section>
 
-      <!-- SELECTED WORK -->
+      <!-- SELECTED WORK. Each card carries a slate: reel number as the hour. -->
       <section class="section work" id="work" aria-labelledby="work-title">
         <div class="container">
-          <section-label text="Selected work"></section-label>
           <div class="work__head">
-            <h2 id="work-title">Eight kinds of video, one editor.</h2>
+            <h2 id="work-title">Selected work</h2>
             <p class="work__intro">Each card loops a few seconds of the real edit. Play counts are public numbers, checked Dec 17, 2026.</p>
           </div>
 
           <div class="work-grid">
             <article class="wcard wcard--feature">
               <div class="wcard__media">
-                <img src="images/work-stills/shortform.jpg" alt="Two vertical reels side by side: a presenter with a keyed prop, and animated lab-range bars." loading="lazy" decoding="async" width="960" height="540" />
+                <img src="images/thumbs/shortform.jpg" alt="Two vertical reels side by side: a presenter talking to camera, and animated lab-range bars." loading="lazy" decoding="async" width="1280" height="720" />
                 <video data-src="video/work/shortform.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
               </div>
               <div class="wcard__body">
-                <p class="wcard__eyebrow">Short-form · Instagram Reels</p>
+                <p class="wcard__meta"><span class="slate">01:00:00:00</span><span>Short-form, Instagram Reels</span></p>
                 <h3 class="wcard__title">Two physician-led wellness brands</h3>
                 <p class="wcard__craft">Prop pop-ins, keyed callouts, animated lab bars and kinetic captions. About 10 reels a week, often same day. Each reel gets 3 test versions that change one thing.</p>
-                <p class="wcard__stat"><strong>2.7M plays</strong> top reel <span>· others 122K, 94.5K, 70K</span></p>
-                <p class="wcard__role">Edit + motion</p>
+                <p class="wcard__stat"><strong>2.7M plays</strong> on the top reel. Others 122K, 94.5K, 70K</p>
               </div>
             </article>
 
             <article class="wcard wcard--feature">
               <div class="wcard__media">
-                <img src="images/work-stills/podcast.jpg" alt="High Functioning podcast set: host and guest in yellow chairs with the show logo on screen." loading="lazy" decoding="async" width="960" height="540" />
+                <img src="images/thumbs/podcast.jpg" alt="High Functioning podcast set: host and guest in yellow chairs with the show logo on the screen behind them." loading="lazy" decoding="async" width="1280" height="720" />
                 <video data-src="video/work/podcast.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
               </div>
               <div class="wcard__body">
-                <p class="wcard__eyebrow">Podcast · Producer and editor since Aug 2024</p>
+                <p class="wcard__meta"><span class="slate">02:00:00:00</span><span>Podcast, producer and editor since Aug 2024</span></p>
                 <h3 class="wcard__title">High Functioning podcast</h3>
                 <p class="wcard__craft">Cameras, lights, mics, multicam edit, audio mix and clips for an interview show hosted by Jason Reposa.</p>
-                <p class="wcard__stat"><strong>80+ episodes</strong> <span>· the team's channel has 304K+ lifetime YouTube views</span></p>
-                <a class="wcard__link" href="hf-podcast.html">Read the case study <span aria-hidden="true">→</span></a>
+                <p class="wcard__stat"><strong>80+ episodes</strong>. The team's channel has 304K+ lifetime YouTube views</p>
+                <a class="wcard__link" href="hf-podcast.html">Read the case study</a>
               </div>
             </article>
 
             <article class="wcard">
               <div class="wcard__media">
-                <img src="images/work-stills/founder.jpg" alt="Two vertical reels with animated data cards: a county statistic and a teen-use chart." loading="lazy" decoding="async" width="960" height="540" />
+                <img src="images/thumbs/founder.jpg" alt="Two vertical reels: an animated statistic card and a founder talking to camera." loading="lazy" decoding="async" width="1280" height="720" />
                 <video data-src="video/work/founder.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
               </div>
               <div class="wcard__body">
-                <p class="wcard__eyebrow">Founder content · Good Feels</p>
+                <p class="wcard__meta"><span class="slate">03:00:00:00</span><span>Founder content, Good Feels</span></p>
                 <h3 class="wcard__title">Jason Reposa</h3>
                 <p class="wcard__craft">Data cards, animated charts, map moves and pull quotes that turn a talking head into a clear point.</p>
-                <p class="wcard__role">Edit + motion</p>
               </div>
             </article>
 
             <article class="wcard">
               <div class="wcard__media">
-                <img src="images/work-stills/genera.jpg" alt="Three vertical music ads with bold captions and a Spotify mark." loading="lazy" decoding="async" width="960" height="540" />
+                <img src="images/thumbs/genera.jpg" alt="Three vertical music ads: a night drive, a couple with wine, a dancer." loading="lazy" decoding="async" width="1280" height="720" />
                 <video data-src="video/work/genera.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
               </div>
               <div class="wcard__body">
-                <p class="wcard__eyebrow">Music campaign ads · Genera Studios</p>
+                <p class="wcard__meta"><span class="slate">04:00:00:00</span><span>Music campaign ads, Genera Studios</span></p>
                 <h3 class="wcard__title">One template, 761 exports</h3>
-                <p class="wcard__craft">I built one After Effects template system for Reels and Meta ads, so each new song is a fill-in, not a rebuild.</p>
-                <p class="wcard__stat"><strong>243 songs</strong> <span>· 761 exports</span></p>
+                <p class="wcard__craft">One After Effects template system for Reels and Meta ads, so each new song is a fill-in, not a rebuild.</p>
+                <p class="wcard__stat"><strong>243 songs</strong>, 761 exports</p>
               </div>
             </article>
 
             <article class="wcard">
               <div class="wcard__media">
-                <img src="images/work-stills/arcane.jpg" alt="Data chart: lands in the average deck across the top 100 commanders, median 35." loading="lazy" decoding="async" width="960" height="540" />
+                <img src="images/thumbs/arcane.jpg" alt="Data chart: lands in the average deck across the top 100 commanders, median 35." loading="lazy" decoding="async" width="1280" height="720" />
                 <video data-src="video/work/arcane.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
               </div>
               <div class="wcard__body">
-                <p class="wcard__eyebrow">My YouTube channel · Magic: The Gathering</p>
+                <p class="wcard__meta"><span class="slate">05:00:00:00</span><span>My channel, Magic: The Gathering</span></p>
                 <h3 class="wcard__title">Arcane Broadcast</h3>
                 <p class="wcard__craft">Data explainers built around animated charts.</p>
-                <p class="wcard__stat"><strong>20K views</strong> <span>· top long-form video</span></p>
+                <p class="wcard__stat"><strong>20K views</strong> on the top long-form video</p>
               </div>
             </article>
 
             <article class="wcard">
               <div class="wcard__media">
-                <img src="images/work-stills/tips.jpg" alt="After Effects screen recording with an aerial shot in the comp viewer." loading="lazy" decoding="async" width="960" height="540" />
+                <img src="images/thumbs/tips.jpg" alt="After Effects comp viewer with a top-down aerial shot of a house." loading="lazy" decoding="async" width="1280" height="720" />
                 <video data-src="video/work/tips.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
               </div>
               <div class="wcard__body">
-                <p class="wcard__eyebrow">My YouTube channel · Tutorials</p>
+                <p class="wcard__meta"><span class="slate">06:00:00:00</span><span>My channel, tutorials</span></p>
                 <h3 class="wcard__title">Maximum Tips</h3>
                 <p class="wcard__craft">How-to tutorials, edited so each step is easy to follow.</p>
-                <p class="wcard__stat"><strong>16K and 15K views</strong> <span>· top tutorials</span></p>
+                <p class="wcard__stat"><strong>16K and 15K views</strong> on the top tutorials</p>
               </div>
             </article>
 
             <article class="wcard">
               <div class="wcard__media">
-                <img src="images/work-stills/realestate.jpg" alt="Aerial drone shot of a white colonial house surrounded by trees." loading="lazy" decoding="async" width="960" height="540" />
+                <img src="images/thumbs/realestate.jpg" alt="Aerial drone shot of a white colonial house surrounded by trees." loading="lazy" decoding="async" width="1280" height="720" />
                 <video data-src="video/work/realestate.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
               </div>
               <div class="wcard__body">
-                <p class="wcard__eyebrow">Real estate + drone · Best View Imaging, Britten Aerial</p>
+                <p class="wcard__meta"><span class="slate">07:00:00:00</span><span>Real estate and drone</span></p>
                 <h3 class="wcard__title">Listing films and aerials</h3>
-                <p class="wcard__craft">Drone, walkthrough and hyperlapse films for Greater Boston brokerages. Earlier: 300+ listing videos at Lamacchia Realty.</p>
-                <p class="wcard__stat"><strong>FAA Part 107</strong> <span>· licensed drone pilot</span></p>
+                <p class="wcard__craft">Drone, walkthrough and hyperlapse films for Greater Boston brokerages with Best View Imaging and Britten Aerial. Earlier: 300+ listing videos at Lamacchia Realty.</p>
+                <p class="wcard__stat"><strong>FAA Part 107</strong> licensed drone pilot</p>
               </div>
             </article>
 
-            <article class="wcard">
+            <article class="wcard wcard--pipe">
               <div class="wcard__media wcard__media--diagram" aria-hidden="true">
                 <ol class="pipe">
                   <li>Transcript</li>
@@ -237,75 +223,53 @@
                 </ol>
               </div>
               <div class="wcard__body">
-                <p class="wcard__eyebrow">Systems · Remotion, FFmpeg, Whisper</p>
+                <p class="wcard__meta"><span class="slate">08:00:00:00</span><span>Systems: Remotion, FFmpeg, Whisper</span></p>
                 <h3 class="wcard__title">AI-assisted editing pipeline</h3>
                 <p class="wcard__craft">Transcripts, moment finding, code-built motion templates and checks for caption timing, sync and text kept off faces. A second PC renders the queue.</p>
-                <p class="wcard__stat wcard__stat--plain">No public metrics yet.</p>
+                <p class="wcard__stat wcard__stat--plain">No public metrics yet</p>
               </div>
             </article>
           </div>
 
-          <p class="work__more"><a href="projects.html">All projects and side tools <span aria-hidden="true">→</span></a></p>
+          <p class="work__more"><a href="projects.html">All projects and side tools</a></p>
         </div>
       </section>
 
       <!-- HOW I WORK -->
       <section class="section how" id="how" aria-labelledby="how-title">
         <div class="container">
-          <section-label text="How I work"></section-label>
-          <h2 id="how-title">From camera to posted, one pipeline.</h2>
+          <h2 id="how-title">From camera to posted</h2>
           <ol class="flow">
-            <li><span class="flow__n">01</span><strong>Capture</strong><span>Cameras, lights, mics and drone on set.</span></li>
-            <li><span class="flow__n">02</span><strong>Edit</strong><span>Multicam, story and pacing in Premiere Pro.</span></li>
-            <li><span class="flow__n">03</span><strong>Motion</strong><span>After Effects and Remotion templates.</span></li>
-            <li><span class="flow__n">04</span><strong>Captions</strong><span>Clean, timed and kept off faces.</span></li>
-            <li><span class="flow__n">05</span><strong>Versions</strong><span>Test cuts that change one thing at a time.</span></li>
-            <li><span class="flow__n">06</span><strong>Publish</strong><span>Schedule, then read the numbers.</span></li>
+            <li><span class="flow__n">1</span><strong>Capture</strong><span>Cameras, lights, mics and drone on set.</span></li>
+            <li><span class="flow__n">2</span><strong>Edit</strong><span>Multicam, story and pacing in Premiere Pro.</span></li>
+            <li><span class="flow__n">3</span><strong>Motion</strong><span>After Effects and Remotion templates.</span></li>
+            <li><span class="flow__n">4</span><strong>Captions</strong><span>Clean, timed and kept off faces.</span></li>
+            <li><span class="flow__n">5</span><strong>Versions</strong><span>Test cuts that change one thing at a time.</span></li>
+            <li><span class="flow__n">6</span><strong>Publish</strong><span>Schedule, then read the numbers.</span></li>
           </ol>
-        </div>
-      </section>
-
-      <!-- TOOLS -->
-      <section class="section tools" id="tools" aria-labelledby="tools-title">
-        <div class="container">
-          <section-label text="Tools"></section-label>
-          <h2 id="tools-title" class="visually-hidden">Tools</h2>
-          <ul class="tool-row">
-            <li>Premiere Pro</li>
-            <li>After Effects</li>
-            <li>DaVinci Resolve</li>
-            <li>Illustrator</li>
-            <li>Remotion</li>
-            <li>FFmpeg</li>
-            <li>Whisper</li>
-            <li>Metricool</li>
-            <li>Notion</li>
-            <li>Matterport</li>
-            <li>FAA Part 107</li>
-          </ul>
+          <p class="tools-line"><span>Tools</span> Premiere Pro, After Effects, DaVinci Resolve, Illustrator, Remotion, FFmpeg, Whisper, Metricool, Notion, Matterport. FAA Part 107 drone pilot.</p>
         </div>
       </section>
 
       <!-- REFERENCES -->
       <section class="section quotes" aria-labelledby="quotes-title">
         <div class="container">
-          <section-label text="What people say"></section-label>
           <h2 id="quotes-title" class="visually-hidden">What people say</h2>
           <div class="quote-row">
             <figure>
               <blockquote>“Jacob was great to work with and is a video editing master.”</blockquote>
-              <figcaption>Victoria Maguire · Regis College</figcaption>
+              <figcaption>Victoria Maguire, Regis College</figcaption>
             </figure>
             <figure>
               <blockquote>“Jacob delivers good quality work in a timely manner and is always eager to see a project to completion.”</blockquote>
-              <figcaption>Kyle Markland · Kyle the Ally</figcaption>
+              <figcaption>Kyle Markland, Kyle the Ally</figcaption>
             </figure>
             <figure>
               <blockquote>“Jacob is an accomplished video editor and drone pilot.”</blockquote>
-              <figcaption>Gary Kelley · Residential Real Estate</figcaption>
+              <figcaption>Gary Kelley, residential real estate</figcaption>
             </figure>
           </div>
-          <p class="quotes__src">From <a href="https://www.linkedin.com/in/jacob-britten-a3b52026/" target="_blank" rel="noopener noreferrer">LinkedIn recommendations</a>.</p>
+          <p class="quotes__src">From <a href="https://www.linkedin.com/in/jacob-britten-a3b52026/" target="_blank" rel="noopener noreferrer">LinkedIn recommendations</a></p>
         </div>
       </section>
 
@@ -313,15 +277,15 @@
       <section class="section contact" id="contact" aria-labelledby="contact-title">
         <div class="container contact__inner">
           <div>
-            <section-label text="Contact"></section-label>
             <h2 id="contact-title">Hiring a video editor?</h2>
             <p class="contact__line">Boston area. Open to on-site or hybrid roles. I usually reply within a day.</p>
           </div>
           <div class="contact__actions">
-            <a class="btn btn-primary" href="mailto:jacobbritten@outlook.com?subject=Video%20Editor%20role">Email me</a>
-            <a class="btn btn-secondary" href="resume.html">View résumé</a>
-            <a class="btn btn-secondary" href="https://www.linkedin.com/in/jacob-britten-a3b52026/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <p class="contact__mail"><a href="mailto:jacobbritten@outlook.com">jacobbritten@outlook.com</a></p>
+            <div class="contact__buttons">
+              <a class="btn btn-primary" href="mailto:jacobbritten@outlook.com?subject=Video%20Editor%20role">Email me</a>
+              <a class="btn btn-secondary" href="resume.html">Résumé</a>
+            </div>
+            <p class="contact__mail"><a href="mailto:jacobbritten@outlook.com">jacobbritten@outlook.com</a> · <a href="https://www.linkedin.com/in/jacob-britten-a3b52026/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
           </div>
         </div>
       </section>
@@ -329,9 +293,9 @@
 
     <dialog class="reel-modal" id="reel-modal" aria-label="Show reel">
       <button type="button" class="reel-modal__close" id="reel-close" aria-label="Close show reel">
-        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
       </button>
-      <video class="reel-modal__video" id="reel-video" controls playsinline preload="none" poster="images/og-reel.jpg"></video>
+      <video class="reel-modal__video" id="reel-video" controls playsinline preload="none" poster="images/thumbs/reel.jpg"></video>
     </dialog>
 
     <site-footer></site-footer>

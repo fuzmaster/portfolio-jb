@@ -35,11 +35,27 @@
   }
   // Without <dialog> support or JS, the button is a plain link to the mp4.
 
-  // ── Hero loop: respect reduced motion ───────────────
-  const heroLoop = document.querySelector('.reel-hero__loop');
+  // ── Hero plate: respect reduced motion, run the slate timecode ──
+  const heroLoop = document.querySelector('.hero-bay__loop');
+  const tc = document.getElementById('hero-tc');
   if (heroLoop && reduced) {
     heroLoop.removeAttribute('autoplay');
     heroLoop.pause();
+  }
+  if (heroLoop && tc && !reduced) {
+    const pad = (n) => String(n).padStart(2, '0');
+    let loops = 0;
+    let last = 0;
+    const tick = () => {
+      const t = heroLoop.currentTime;
+      if (t < last) loops += 1; // the plate looped; keep counting up like a record deck
+      last = t;
+      const total = loops * (heroLoop.duration || 7) + t;
+      const s = Math.floor(total);
+      tc.textContent = `01:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}:${pad(Math.floor((total % 1) * 30))}`;
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
   }
 
   // ── Card loops: load and play only while on screen ──

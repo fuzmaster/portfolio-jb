@@ -33,7 +33,7 @@ class SiteNav extends HTMLElement {
               <line x1="24.2" y1="8" x2="27.8" y2="8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
               <circle cx="29.5" cy="8" r="2.2"/>
             </svg>
-            <span class="logo__text">JACOB BRITTEN</span>
+            <span class="logo__text">Jacob Britten</span>
           </a>
           <nav aria-label="Main navigation">
             <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
