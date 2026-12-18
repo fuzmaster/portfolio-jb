@@ -3,19 +3,17 @@ class SiteNav extends HTMLElement {
     const current = this.getAttribute('current') || '';
 
     const links = [
-      { href: '/projects.html', label: 'Work', key: 'projects' },
-      { href: '/lab.html', label: 'Tools', key: 'lab' },
-      { href: '/local-business-content-system.html', label: 'Services', key: 'services' },
+      { href: '/index.html#work', label: 'Work', key: 'work' },
+      { href: '/hf-podcast.html', label: 'Podcast', key: 'podcast' },
+      { href: '/projects.html', label: 'Projects', key: 'projects' },
       { href: '/about.html', label: 'About', key: 'about' },
       { href: '/index.html#contact', label: 'Contact', key: 'contact' },
     ];
-
     const linkMarkup = links
       .map((link) => {
         const active =
           current === link.key ||
-          (current === 'home' && link.key === 'about') ||
-          (current === 'projects' && link.key === 'projects');
+          (current === 'home' && link.key === 'work');
 
         return `<li><a href="${link.href}"${active ? ' class="active" aria-current="page"' : ''}>${link.label}</a></li>`;
       })
@@ -110,14 +108,15 @@ class SiteFooter extends HTMLElement {
     this.innerHTML = `
       <footer class="footer">
         <div class="container footer-inner">
-          <p>Jacob Britten — Media Producer &amp; Creative Technologist · Boston area</p>
+          <p>Jacob Britten · Video Editor &amp; Motion Designer · Boston area</p>
           <div class="footer-links">
-            <a href="/projects.html">Work</a>
+            <a href="/index.html#work">Work</a>
+            <a href="/hf-podcast.html">Podcast</a>
+            <a href="/projects.html">Projects</a>
             <a href="/lab.html">Tools</a>
-            <a href="/local-business-content-system.html">Services</a>
+            <a href="/resume.html">Résumé</a>
             <a href="/background.html">Background</a>
-            <a href="/now.html">Now</a>
-            <a href="/support.html">Support</a>
+            <a href="/local-business-content-system.html">Services</a>
             <a href="/index.html#contact">Contact</a>
           </div>
         </div>

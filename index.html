@@ -3,40 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jacob Britten | Media Producer &amp; Creative Technologist</title>
+    <title>Jacob Britten | Video Editor &amp; Motion Designer</title>
     <meta
       name="description"
-      content="Production-first media specialist. Podcast production, video editing, motion graphics, captions, and the React + Remotion workflow tools that make media teams ship cleaner and faster. Part of the production team behind the High Functioning Podcast — 304K+ lifetime YouTube views."
+      content="Jacob Britten is a video editor and motion designer near Boston. Short-form reels, podcast editing, motion graphics and template systems. Watch the show reel."
     />
     <link rel="canonical" href="https://jacobbritten.com/" />
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jacobbritten.com/" />
     <meta property="og:site_name" content="Jacob Britten" />
-    <meta property="og:title" content="Jacob Britten | Media Producer &amp; Creative Technologist" />
-    <meta property="og:description" content="I produce podcasts, video, motion graphics, and captions — and build the tools that make media work repeatable. Part of the production team behind the High Functioning Podcast (304K+ lifetime YouTube views)." />
-    <meta property="og:image" content="https://jacobbritten.com/images/og-share.jpg" />
-    <meta property="og:image:alt" content="Jacob Britten — Media Producer &amp; Creative Technologist, with a cyan audio waveform on a dark background" />
+    <meta property="og:title" content="Jacob Britten | Video Editor &amp; Motion Designer" />
+    <meta property="og:description" content="Short-form, podcast and motion systems. Watch the show reel." />
+    <meta property="og:image" content="https://jacobbritten.com/images/og-reel.jpg" />
+    <meta property="og:image:alt" content="Jacob Britten, Video Editor and Motion Designer. Show reel title card on a dark background." />
 
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Jacob Britten | Media Producer &amp; Creative Technologist" />
-    <meta name="twitter:description" content="Podcast production, video, motion graphics, captions — plus the workflow tools that make media teams ship faster. 304K+ lifetime views on the High Functioning Podcast I helped produce." />
-    <meta name="twitter:image" content="https://jacobbritten.com/images/og-share.jpg" />
+    <meta name="twitter:title" content="Jacob Britten | Video Editor &amp; Motion Designer" />
+    <meta name="twitter:description" content="Short-form, podcast and motion systems. Watch the show reel." />
+    <meta name="twitter:image" content="https://jacobbritten.com/images/og-reel.jpg" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2" />
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2" />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
 
     <link rel="stylesheet" href="redesign.css" />
+    <link rel="stylesheet" href="home.css" />
 
-    <!-- JSON-LD: Person — for recruiter tools, LinkedIn-style scrapers, Google knowledge panel -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -44,8 +40,8 @@
       "name": "Jacob Britten",
       "url": "https://jacobbritten.com/",
       "image": "https://jacobbritten.com/images/jacob-headshot.jpg",
-      "jobTitle": "Media Producer & Creative Technologist",
-      "description": "Production-first media specialist in the Boston area. Produces podcasts, video, motion graphics, and captions, and builds the React + Remotion workflow tools that make media teams ship faster.",
+      "jobTitle": "Video Editor & Motion Designer",
+      "description": "Video editor and motion designer in the Boston area. Short-form reels, podcast editing, motion graphics and template systems.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Boston",
@@ -53,18 +49,15 @@
         "addressCountry": "US"
       },
       "knowsAbout": [
-        "Podcast Production",
         "Video Editing",
         "Motion Graphics",
-        "Captions and Accessibility",
-        "Instructional and Training Media",
-        "Audio Post-Production",
-        "Workflow Tooling",
-        "Drone and Real Estate Media",
+        "Short-form Video",
+        "Podcast Editing",
+        "Captions",
+        "After Effects",
+        "Premiere Pro",
         "Remotion",
-        "React",
-        "TypeScript",
-        "Next.js"
+        "Drone Video"
       ],
       "sameAs": [
         "https://www.linkedin.com/in/jacob-britten-a3b52026/",
@@ -76,358 +69,275 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.svg" />
   </head>
-  <body>
+  <body class="home">
     <a class="skip-link" href="#main">Skip to content</a>
 
     <site-nav current="home"></site-nav>
 
     <main id="main">
-      <section class="hero" id="hero" aria-labelledby="hero-title">
-        <div class="container">
-          <div class="hero-avatar-row">
-            <img
-              src="images/jacob-headshot.jpg"
-              alt="Jacob Britten"
-              class="hero-avatar"
-              fetchpriority="high"
-              decoding="async"
-            />
-            <div class="hero-avatar-meta">
-              <span class="hero-avatar-name">Jacob Britten</span>
-              <span class="hero-avatar-title">Media Producer &amp; Creative Technologist</span>
-            </div>
-          </div>
-          <div class="hero-copy">
-            <h1 id="hero-title">I produce podcasts, social video, motion graphics, and captions — and build the workflows that make media production <em>repeatable</em>.</h1>
-            <p>
-              Boston-area media producer focused on podcast production, short-form video,
-              motion graphics, captions, and AI-assisted workflow systems. As part of the
-              production team behind the High Functioning Podcast — an 80+ episode archive
-              with 304K+ lifetime YouTube views. Open to on-site and hybrid roles.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="projects.html">See the work</a>
-              <a class="btn btn-secondary" href="#contact">Hire me</a>
-            </div>
-            <p class="hero-availability">
-              <span class="hero-availability__dot" aria-hidden="true"></span>
-              Based in the Boston area · Open to on-site or hybrid roles
-            </p>
-            <div class="hero-roles" aria-label="Roles I'm hiring into">
-              <p class="hero-roles__label">Roles I'm hiring into</p>
-              <ul class="hero-roles__list">
-                <li><a href="hf-podcast.html">Media Producer</a></li>
-                <li><a href="projects.html">Multimedia Specialist</a></li>
-                <li><a href="hf-podcast.html#the-pipeline-i-built">Technical Producer</a></li>
-                <li><a href="work/podcast.html">Podcast Producer</a></li>
-                <li><span aria-disabled="true">Learning Media Producer</span></li>
-                <li><a href="lab.html">Creative Technologist</a></li>
-              </ul>
-            </div>
-            <ul class="hero-meta" aria-label="Key delivery outcomes">
-              <li>304K+ lifetime YouTube views — High Functioning Podcast (production team)</li>
-              <li>Repeatable editing, caption, and review workflows for faster podcast-to-social turnaround</li>
-              <li>80+ episodes supported with editing, captions, clips, and graphics</li>
-            </ul>
-          </div>
+      <!-- HERO. The show reel path lives in ONE place: the href on #play-reel.
+           Swap the file there (or overwrite video/reel.mp4) when reel v3 is ready. -->
+      <section class="reel-hero" aria-labelledby="home-title">
+        <div class="reel-hero__media" aria-hidden="true">
+          <video
+            class="reel-hero__loop"
+            src="video/reel-loop.mp4"
+            poster="images/work-stills/reel-poster.jpg"
+            muted
+            loop
+            playsinline
+            autoplay
+            preload="metadata"
+          ></video>
+          <div class="reel-hero__shade"></div>
         </div>
-      </section>
 
-      <section class="section path-split" aria-label="Two ways to work with me">
-        <div class="container">
-          <div class="path-split__grid">
-            <article class="path-card">
-              <h2>Hiring for media production?</h2>
-              <p>View podcast production, social video, motion graphics, captions, and workflow tooling projects.</p>
-              <div class="path-card__cta">
-                <a class="btn btn-primary" href="projects.html">View work</a>
-                <a class="btn btn-secondary" href="resume.html">View résumé</a>
-              </div>
-            </article>
-            <article class="path-card">
-              <h2>Need content for a local business?</h2>
-              <p>I turn your existing photos, videos, website, and past work into reels, posts, captions, and a simple posting plan.</p>
-              <p class="path-card__price">Starter Pack: $500</p>
-              <div class="path-card__cta">
-                <a class="btn btn-primary" href="mailto:jacobbritten@outlook.com?subject=Local%20Business%20Content%20Starter%20Pack&amp;body=Hi%20Jacob%2C%20I%27d%20like%20the%20%24500%20Starter%20Pack.%0A%0AMy%20business%3A%20%0AWhat%20we%20do%3A%20%0AWebsite%20or%20social%20link%3A%20%0AWhat%20I%27d%20like%20more%20customers%20to%20understand%3A%20">Get the $500 Starter Pack</a>
-                <a class="btn btn-secondary" href="woodworking-content-system.html">See a sample content system</a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="capabilities" aria-label="What I do">
-        <div class="container">
-          <p class="capabilities__label">What I do</p>
-          <ul class="capabilities__grid">
-            <li>Podcast Production</li>
-            <li>Video Editing</li>
-            <li>Motion Graphics</li>
-            <li>Captions &amp; Accessibility</li>
-            <li>Instructional &amp; Training Media</li>
-            <li>Audio Post</li>
-            <li>YouTube Packaging</li>
-            <li>Workflow Tooling</li>
-            <li>Drone &amp; Real Estate Media</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="section" id="work" aria-labelledby="work-title">
-        <div class="container">
-          <section-label text="Selected Work"></section-label>
-          <h2 id="work-title" class="sr-only-visually" hidden>Selected Work</h2>
-          <div class="work-index">
-            <a class="work-row" href="hf-podcast.html">
-              <span class="work-row__num">01</span>
-              <span><span class="work-row__title">High Functioning Podcast</span><span class="work-row__desc">80+ episodes supported. 304K+ lifetime YouTube views.</span></span>
-              <span class="work-row__meta">Case Study <span class="arrow">↗</span></span>
-            </a>
-            <a class="work-row" href="https://quotecheck.homes" target="_blank" rel="noopener noreferrer">
-              <span class="work-row__num">02</span>
-              <span><span class="work-row__title">QuoteCheck Home</span><span class="work-row__desc">Compare contractor bids, spot scope gaps, generate the questions to ask.</span></span>
-              <span class="work-row__meta">Vite · TS <span class="arrow">↗</span></span>
-            </a>
-            <a class="work-row" href="https://will-my-helix-work.vercel.app" target="_blank" rel="noopener noreferrer">
-              <span class="work-row__num">03</span>
-              <span><span class="work-row__title">Will My Helix Work?</span><span class="work-row__desc">Model-railroad helix risk checker across five build dimensions.</span></span>
-              <span class="work-row__meta">Next.js <span class="arrow">↗</span></span>
-            </a>
-            <a class="work-row" href="https://artist-alley-break-even.vercel.app" target="_blank" rel="noopener noreferrer">
-              <span class="work-row__num">04</span>
-              <span><span class="work-row__title">Artist Alley Break-Even</span><span class="work-row__desc">Tells convention vendors how many items they must sell to profit.</span></span>
-              <span class="work-row__meta">Vite · TS <span class="arrow">↗</span></span>
-            </a>
-            <a class="work-row" href="projects.html">
-              <span class="work-row__num">05</span>
-              <span><span class="work-row__title">Genera-Reels Engine</span><span class="work-row__desc">Template-driven batch short-form video rendering.</span></span>
-              <span class="work-row__meta">Remotion · Zod <span class="arrow">↗</span></span>
-            </a>
-          </div>
-          <div class="work-more">
-            <a class="btn btn-secondary" href="projects.html">See all projects →</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="stack" aria-labelledby="home-stack-title">
-        <div class="container">
-          <section-label text="The stack behind the work"></section-label>
-          <h2 id="home-stack-title" class="sr-only-visually" hidden>The stack behind the work</h2>
-          <div class="stack-band__inner">
-            <div class="stack-band__copy">
-              <strong>BA Graphic Design. MS, Information Technology. MBA.</strong>
-              <p>
-                That mix lets me move from visual systems to working web tools to business
-                strategy — which is why my projects usually sit between media production,
-                automation, dashboards, and content systems.
-              </p>
-            </div>
-            <a class="btn btn-primary" href="background.html">See how the stack connects</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="services" aria-labelledby="home-services-title">
-        <div class="container">
-          <section-label text="Local Business Content Systems"></section-label>
-          <h2 id="home-services-title" class="sr-only-visually" hidden>Local Business Content Systems</h2>
-          <div class="stack-band__inner">
-            <div class="stack-band__copy">
-              <strong>Local Business Content Systems</strong>
-              <p>
-                You already have content. It's just scattered across phones, folders, websites,
-                old posts, and finished jobs. I turn that material into a simple system for reels,
-                posts, captions, and a monthly posting plan.
-              </p>
-              <ul class="svc-includes">
-                <li>Turn existing photos and videos into post ideas</li>
-                <li>Create reel concepts, captions, and a shot list</li>
-                <li>Build a simple content calendar your business can actually follow</li>
-              </ul>
-              <p class="svc-home-price">Starter Pack: $500</p>
-            </div>
-            <div class="svc-home-cta">
-              <a class="btn btn-primary" href="mailto:jacobbritten@outlook.com?subject=Local%20Business%20Content%20Starter%20Pack&amp;body=Hi%20Jacob%2C%20I%27d%20like%20the%20%24500%20Starter%20Pack.%0A%0AMy%20business%3A%20%0AWhat%20we%20do%3A%20%0AWebsite%20or%20social%20link%3A%20%0AWhat%20I%27d%20like%20more%20customers%20to%20understand%3A%20">Get the $500 Starter Pack</a>
-              <a class="btn btn-secondary" href="local-business-content-system.html">View the service</a>
-              <a class="btn btn-secondary" href="woodworking-content-system.html">See a sample content system</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="about" aria-labelledby="about-title">
-        <div class="container">
-          <section-label text="About"></section-label>
-          <h2 id="about-title">How I work</h2>
-          <ul class="how-pillars">
-            <li>
-              <span class="how-pillars__k">Production</span>
-              Hands on every job — edit, mix, caption, package. I don't ship work I haven't touched.
-            </li>
-            <li>
-              <span class="how-pillars__k">Systems</span>
-              Repeatable workflows behind every show. The pipeline absorbs the work that doesn't need a human.
-            </li>
-            <li>
-              <span class="how-pillars__k">Delivery</span>
-              AI-assisted scaffolding, human-shipped output. The High Functioning Podcast is the primary proof: 304K+ lifetime views across an 80+ episode archive.
-            </li>
-          </ul>
-
-          <div class="metrics-grid" aria-label="Performance metrics">
-            <article class="metric-card">
-              <p class="metric-label">Lifetime Views</p>
-              <p class="metric-value">304K+</p>
-              <p class="metric-detail">High Functioning Podcast: 304K+ lifetime YouTube views across an 80+ episode archive I helped produce.</p>
-            </article>
-            <article class="metric-card">
-              <p class="metric-label">Post-Production</p>
-              <p class="metric-value">Repeatable</p>
-              <p class="metric-detail">Repeatable editing, caption, and review workflows with React + Remotion that reduce repetitive manual work.</p>
-            </article>
-            <article class="metric-card">
-              <p class="metric-label">Episodes Supported</p>
-              <p class="metric-value">80+</p>
-              <p class="metric-detail">Editing, captions, clips, and social packaging across the archive — render-ready and human-reviewed.</p>
-            </article>
-          </div>
-
-          <div class="hf-case" aria-label="High Functioning Podcast growth case study">
-            <div class="hf-case__visual">
-              <img
-                src="images/audience_growth_svg_preview.svg"
-                alt="High Functioning Podcast audience growth chart: from 41 monthly views in October 2024 to a 31,961 monthly peak in April 2025. Recent momentum is about 18,000 views per 28 days."
-                class="hf-case__chart"
-                width="800"
-                height="500"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <div class="hf-case__content">
-              <p class="hf-case__eyebrow">Case Study — High Functioning Podcast</p>
-              <h3 class="hf-case__heading">The show grew from 41 to a 31K+ monthly peak.</h3>
-              <p class="hf-case__body">
-                As part of the production team, I helped build the media workflow behind the
-                show — editing, captions, clips, graphics, and analytics review — so a small
-                team could keep booking and publishing high-profile niche guests on a
-                consistent schedule.
-              </p>
-              <dl class="hf-milestones" aria-label="Audience growth milestones">
-                <div class="hf-milestone">
-                  <dt class="hf-milestone__date">Oct '24</dt>
-                  <dd class="hf-milestone__value">41</dd>
-                  <dd class="hf-milestone__label">views/mo · baseline</dd>
-                </div>
-                <div class="hf-milestone">
-                  <dt class="hf-milestone__date">Jan '25</dt>
-                  <dd class="hf-milestone__value">16K+</dd>
-                  <dd class="hf-milestone__label">first spike</dd>
-                </div>
-                <div class="hf-milestone">
-                  <dt class="hf-milestone__date">Apr '25</dt>
-                  <dd class="hf-milestone__value">31,961</dd>
-                  <dd class="hf-milestone__label">breakout peak</dd>
-                </div>
-                <div class="hf-milestone">
-                  <dt class="hf-milestone__date">Recent</dt>
-                  <dd class="hf-milestone__value">18K+</dd>
-                  <dd class="hf-milestone__label">views · 28 days</dd>
-                </div>
-              </dl>
-              <p class="hf-case__total">
-                <strong>304K+</strong> lifetime YouTube views · channel total
-              </p>
-              <p class="hf-case__note">
-                31K+ was a historical monthly peak (Apr 2025), not current. Recent YouTube
-                momentum: 18K+ views / 28 days.
-              </p>
-            </div>
-          </div>
-
-          <div class="about-split">
-            <article class="stack-card" aria-labelledby="stack-title">
-              <h3 id="stack-title">Stack and deployment profile</h3>
-              <ul>
-                <li>React + Remotion composition layer</li>
-                <li>Node.js orchestration and transcript processing</li>
-                <li>Zod schemas for input and render validation</li>
-                <li>Playwright tests for UI and workflow verification</li>
-                <li>Vercel deployment with serverless integrations</li>
-              </ul>
-            </article>
-
-            <article class="stack-card" aria-labelledby="workflow-title">
-              <h3 id="workflow-title">Execution workflow</h3>
-              <p>
-                1) Define relational data schema and API contracts.
-                2) Scaffold component surfaces with Copilot/Claude.
-                3) Implement integration logic manually.
-                4) Validate with Playwright and contract checks.
-                5) Deploy via CI and monitor output quality.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="testimonials" aria-labelledby="testimonials-title">
-        <div class="container">
-          <section-label text="References"></section-label>
-          <h2 id="testimonials-title">What people I've worked with say</h2>
-          <p class="references-source">Verbatim from <a href="https://www.linkedin.com/in/jacob-britten-a3b52026/" target="_blank" rel="noopener noreferrer">LinkedIn recommendations</a>. Click a name to verify on LinkedIn.</p>
-          <div class="testimonials-grid">
-            <article class="testimonial-card">
-              <p class="testimonial-quote">Jacob was great to work with and is a video editing master. He can take any idea and bring it to fruition, creating immensely high quality videos for anything you may need.</p>
-              <p class="testimonial-name">Victoria Maguire</p>
-              <p class="testimonial-role">Associate Director, Advancement Communications · Regis College</p>
-            </article>
-            <article class="testimonial-card">
-              <p class="testimonial-quote">I hired Jacob to do the logo design and video editing for my consultancy, Kyle the Ally. Jacob delivers good quality work in a timely manner and is always eager to see a project to completion.</p>
-              <p class="testimonial-name">Kyle Markland</p>
-              <p class="testimonial-role">Sr. Vehicle Dynamics Simulation Engineer · Rivian · MIT</p>
-            </article>
-            <article class="testimonial-card">
-              <p class="testimonial-quote">Jacob is an accomplished video editor and drone pilot. He recently did a drone shoot for one of my listings and did a fabulous job without any direction or input from me. Highly recommended.</p>
-              <p class="testimonial-name">Gary Kelley</p>
-              <p class="testimonial-role">Broker/Owner · Residential Real Estate</p>
-            </article>
-            <article class="testimonial-card">
-              <p class="testimonial-quote">Jacob was a pleasure to work with — kind, creative, and a great editor. He works so quickly and adds his own touch so you get it done fast and better than you could have imagined.</p>
-              <p class="testimonial-name">Lindsay Favazza</p>
-              <p class="testimonial-role">VP of Marketing · Lamacchia Realty</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="contact" aria-labelledby="contact-title">
-        <div class="container contact-wrap">
-          <section-label text="Contact"></section-label>
-          <h2 id="contact-title">Hire me to run, fix, or scale your media production</h2>
-          <p class="section-intro">
-            The fastest way to reach me is email. Podcast and video production, motion graphics,
-            captions, or the workflow tooling around them — send some project context and I'll
-            reply shortly. I usually reply within 24 hours.
+        <div class="container reel-hero__inner">
+          <p class="reel-hero__eyebrow">Show reel 2026 · Boston area</p>
+          <h1 id="home-title" class="reel-hero__name">Jacob Britten<span>.</span></h1>
+          <p class="reel-hero__role">Video Editor &amp; Motion Designer</p>
+          <p class="reel-hero__line">
+            I cut short-form, edit podcasts and build motion systems that help a small team ship more video.
           </p>
 
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="mailto:jacobbritten@outlook.com?subject=Portfolio%20Inquiry%20-%20Producer%20Role">Email me directly</a>
+          <div class="reel-hero__actions">
+            <a
+              class="btn btn-primary btn-play"
+              id="play-reel"
+              href="video/reel.mp4"
+              data-reel-duration="1:15"
+            >
+              <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>
+              Play show reel <span class="btn-play__time">1:15</span>
+            </a>
+            <a class="btn btn-secondary" href="#work">Selected work</a>
+            <a class="btn btn-secondary" href="resume.html">Résumé</a>
+          </div>
+
+          <ul class="reel-hero__proof" aria-label="Highlights">
+            <li><strong>2.7M</strong> plays on my top short-form reel</li>
+            <li><strong>80+</strong> episodes in the podcast I produce and edit</li>
+            <li><strong>761</strong> exports from one template system</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SELECTED WORK -->
+      <section class="section work" id="work" aria-labelledby="work-title">
+        <div class="container">
+          <section-label text="Selected work"></section-label>
+          <div class="work__head">
+            <h2 id="work-title">Eight kinds of video, one editor.</h2>
+            <p class="work__intro">Each card loops a few seconds of the real edit. Play counts are public numbers, checked Dec 17, 2026.</p>
+          </div>
+
+          <div class="work-grid">
+            <article class="wcard wcard--feature">
+              <div class="wcard__media">
+                <img src="images/work-stills/shortform.jpg" alt="Two vertical reels side by side: a presenter with a keyed prop, and animated lab-range bars." loading="lazy" decoding="async" width="960" height="540" />
+                <video data-src="video/work/shortform.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="wcard__body">
+                <p class="wcard__eyebrow">Short-form · Instagram Reels</p>
+                <h3 class="wcard__title">Two physician-led wellness brands</h3>
+                <p class="wcard__craft">Prop pop-ins, keyed callouts, animated lab bars and kinetic captions. About 10 reels a week, often same day. Each reel gets 3 test versions that change one thing.</p>
+                <p class="wcard__stat"><strong>2.7M plays</strong> top reel <span>· others 122K, 94.5K, 70K</span></p>
+                <p class="wcard__role">Edit + motion</p>
+              </div>
+            </article>
+
+            <article class="wcard wcard--feature">
+              <div class="wcard__media">
+                <img src="images/work-stills/podcast.jpg" alt="High Functioning podcast set: host and guest in yellow chairs with the show logo on screen." loading="lazy" decoding="async" width="960" height="540" />
+                <video data-src="video/work/podcast.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="wcard__body">
+                <p class="wcard__eyebrow">Podcast · Producer and editor since Aug 2024</p>
+                <h3 class="wcard__title">High Functioning podcast</h3>
+                <p class="wcard__craft">Cameras, lights, mics, multicam edit, audio mix and clips for an interview show hosted by Jason Reposa.</p>
+                <p class="wcard__stat"><strong>80+ episodes</strong> <span>· the team's channel has 304K+ lifetime YouTube views</span></p>
+                <a class="wcard__link" href="hf-podcast.html">Read the case study <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="wcard">
+              <div class="wcard__media">
+                <img src="images/work-stills/founder.jpg" alt="Two vertical reels with animated data cards: a county statistic and a teen-use chart." loading="lazy" decoding="async" width="960" height="540" />
+                <video data-src="video/work/founder.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="wcard__body">
+                <p class="wcard__eyebrow">Founder content · Good Feels</p>
+                <h3 class="wcard__title">Jason Reposa</h3>
+                <p class="wcard__craft">Data cards, animated charts, map moves and pull quotes that turn a talking head into a clear point.</p>
+                <p class="wcard__role">Edit + motion</p>
+              </div>
+            </article>
+
+            <article class="wcard">
+              <div class="wcard__media">
+                <img src="images/work-stills/genera.jpg" alt="Three vertical music ads with bold captions and a Spotify mark." loading="lazy" decoding="async" width="960" height="540" />
+                <video data-src="video/work/genera.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="wcard__body">
+                <p class="wcard__eyebrow">Music campaign ads · Genera Studios</p>
+                <h3 class="wcard__title">One template, 761 exports</h3>
+                <p class="wcard__craft">I built one After Effects template system for Reels and Meta ads, so each new song is a fill-in, not a rebuild.</p>
+                <p class="wcard__stat"><strong>243 songs</strong> <span>· 761 exports</span></p>
+              </div>
+            </article>
+
+            <article class="wcard">
+              <div class="wcard__media">
+                <img src="images/work-stills/arcane.jpg" alt="Data chart: lands in the average deck across the top 100 commanders, median 35." loading="lazy" decoding="async" width="960" height="540" />
+                <video data-src="video/work/arcane.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="wcard__body">
+                <p class="wcard__eyebrow">My YouTube channel · Magic: The Gathering</p>
+                <h3 class="wcard__title">Arcane Broadcast</h3>
+                <p class="wcard__craft">Data explainers built around animated charts.</p>
+                <p class="wcard__stat"><strong>20K views</strong> <span>· top long-form video</span></p>
+              </div>
+            </article>
+
+            <article class="wcard">
+              <div class="wcard__media">
+                <img src="images/work-stills/tips.jpg" alt="After Effects screen recording with an aerial shot in the comp viewer." loading="lazy" decoding="async" width="960" height="540" />
+                <video data-src="video/work/tips.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="wcard__body">
+                <p class="wcard__eyebrow">My YouTube channel · Tutorials</p>
+                <h3 class="wcard__title">Maximum Tips</h3>
+                <p class="wcard__craft">How-to tutorials, edited so each step is easy to follow.</p>
+                <p class="wcard__stat"><strong>16K and 15K views</strong> <span>· top tutorials</span></p>
+              </div>
+            </article>
+
+            <article class="wcard">
+              <div class="wcard__media">
+                <img src="images/work-stills/realestate.jpg" alt="Aerial drone shot of a white colonial house surrounded by trees." loading="lazy" decoding="async" width="960" height="540" />
+                <video data-src="video/work/realestate.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="wcard__body">
+                <p class="wcard__eyebrow">Real estate + drone · Best View Imaging, Britten Aerial</p>
+                <h3 class="wcard__title">Listing films and aerials</h3>
+                <p class="wcard__craft">Drone, walkthrough and hyperlapse films for Greater Boston brokerages. Earlier: 300+ listing videos at Lamacchia Realty.</p>
+                <p class="wcard__stat"><strong>FAA Part 107</strong> <span>· licensed drone pilot</span></p>
+              </div>
+            </article>
+
+            <article class="wcard">
+              <div class="wcard__media wcard__media--diagram" aria-hidden="true">
+                <ol class="pipe">
+                  <li>Transcript</li>
+                  <li>Find moments</li>
+                  <li>Motion templates</li>
+                  <li>Auto QA</li>
+                  <li>Review</li>
+                  <li>Render queue</li>
+                </ol>
+              </div>
+              <div class="wcard__body">
+                <p class="wcard__eyebrow">Systems · Remotion, FFmpeg, Whisper</p>
+                <h3 class="wcard__title">AI-assisted editing pipeline</h3>
+                <p class="wcard__craft">Transcripts, moment finding, code-built motion templates and checks for caption timing, sync and text kept off faces. A second PC renders the queue.</p>
+                <p class="wcard__stat wcard__stat--plain">No public metrics yet.</p>
+              </div>
+            </article>
+          </div>
+
+          <p class="work__more"><a href="projects.html">All projects and side tools <span aria-hidden="true">→</span></a></p>
+        </div>
+      </section>
+
+      <!-- HOW I WORK -->
+      <section class="section how" id="how" aria-labelledby="how-title">
+        <div class="container">
+          <section-label text="How I work"></section-label>
+          <h2 id="how-title">From camera to posted, one pipeline.</h2>
+          <ol class="flow">
+            <li><span class="flow__n">01</span><strong>Capture</strong><span>Cameras, lights, mics and drone on set.</span></li>
+            <li><span class="flow__n">02</span><strong>Edit</strong><span>Multicam, story and pacing in Premiere Pro.</span></li>
+            <li><span class="flow__n">03</span><strong>Motion</strong><span>After Effects and Remotion templates.</span></li>
+            <li><span class="flow__n">04</span><strong>Captions</strong><span>Clean, timed and kept off faces.</span></li>
+            <li><span class="flow__n">05</span><strong>Versions</strong><span>Test cuts that change one thing at a time.</span></li>
+            <li><span class="flow__n">06</span><strong>Publish</strong><span>Schedule, then read the numbers.</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- TOOLS -->
+      <section class="section tools" id="tools" aria-labelledby="tools-title">
+        <div class="container">
+          <section-label text="Tools"></section-label>
+          <h2 id="tools-title" class="visually-hidden">Tools</h2>
+          <ul class="tool-row">
+            <li>Premiere Pro</li>
+            <li>After Effects</li>
+            <li>DaVinci Resolve</li>
+            <li>Illustrator</li>
+            <li>Remotion</li>
+            <li>FFmpeg</li>
+            <li>Whisper</li>
+            <li>Metricool</li>
+            <li>Notion</li>
+            <li>Matterport</li>
+            <li>FAA Part 107</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- REFERENCES -->
+      <section class="section quotes" aria-labelledby="quotes-title">
+        <div class="container">
+          <section-label text="What people say"></section-label>
+          <h2 id="quotes-title" class="visually-hidden">What people say</h2>
+          <div class="quote-row">
+            <figure>
+              <blockquote>“Jacob was great to work with and is a video editing master.”</blockquote>
+              <figcaption>Victoria Maguire · Regis College</figcaption>
+            </figure>
+            <figure>
+              <blockquote>“Jacob delivers good quality work in a timely manner and is always eager to see a project to completion.”</blockquote>
+              <figcaption>Kyle Markland · Kyle the Ally</figcaption>
+            </figure>
+            <figure>
+              <blockquote>“Jacob is an accomplished video editor and drone pilot.”</blockquote>
+              <figcaption>Gary Kelley · Residential Real Estate</figcaption>
+            </figure>
+          </div>
+          <p class="quotes__src">From <a href="https://www.linkedin.com/in/jacob-britten-a3b52026/" target="_blank" rel="noopener noreferrer">LinkedIn recommendations</a>.</p>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact__inner">
+          <div>
+            <section-label text="Contact"></section-label>
+            <h2 id="contact-title">Hiring a video editor?</h2>
+            <p class="contact__line">Boston area. Open to on-site or hybrid roles. I usually reply within a day.</p>
+          </div>
+          <div class="contact__actions">
+            <a class="btn btn-primary" href="mailto:jacobbritten@outlook.com?subject=Video%20Editor%20role">Email me</a>
             <a class="btn btn-secondary" href="resume.html">View résumé</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/jacob-britten-a3b52026/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <p class="contact__mail"><a href="mailto:jacobbritten@outlook.com">jacobbritten@outlook.com</a></p>
           </div>
-          <p class="contact-privacy">
-            Or reach me at <a href="mailto:jacobbritten@outlook.com">jacobbritten@outlook.com</a>.
-            Your message goes straight to me — I don't share it, sell it, or feed it to anything.
-          </p>
         </div>
       </section>
     </main>
+
+    <dialog class="reel-modal" id="reel-modal" aria-label="Show reel">
+      <button type="button" class="reel-modal__close" id="reel-close" aria-label="Close show reel">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <video class="reel-modal__video" id="reel-video" controls playsinline preload="none" poster="images/og-reel.jpg"></video>
+    </dialog>
 
     <site-footer></site-footer>
 
     <script src="components.js"></script>
     <script src="main.js"></script>
+    <script src="home.js"></script>
   </body>
 </html>
