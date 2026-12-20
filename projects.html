@@ -3,31 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects | Jacob Britten — Media Producer &amp; Creative Technologist</title>
+    <title>Projects | Jacob Britten, Video Editor and Motion Designer</title>
     <meta
       name="description"
-      content="Production systems, workflow tooling, and lab builds by Jacob Britten — React + Remotion pipelines, Playwright QA, Zod schema validation, and programmatic video generation."
+      content="Video, podcast, motion and real estate work by Jacob Britten, followed by small video and web tools."
     />
     <link rel="canonical" href="https://jacobbritten.com/projects.html" />
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jacobbritten.com/projects.html" />
     <meta property="og:site_name" content="Jacob Britten" />
-    <meta property="og:title" content="Projects | Jacob Britten — Media Producer &amp; Creative Technologist" />
-    <meta property="og:description" content="React + Remotion pipelines, Playwright QA utilities, Zod schema validation, and programmatic video generation tools. Repeatable post-production workflows across a 100+ episode podcast archive." />
-    <meta property="og:image" content="https://jacobbritten.com/images/og-share.jpg" />
-    <meta property="og:image:alt" content="Jacob Britten — Media Producer &amp; Creative Technologist, with a cyan audio waveform on a dark background" />
+    <meta property="og:title" content="Projects | Jacob Britten, Video Editor and Motion Designer" />
+    <meta property="og:description" content="Video, podcast, motion and real estate work by Jacob Britten, followed by small video and web tools." />
+    <meta property="og:image" content="https://jacobbritten.com/images/og-reel-v4.jpg" />
+    <meta property="og:image:alt" content="Jacob Britten, Video Editor and Motion Designer. Show reel title card over a sunset aerial." />
 
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Projects | Jacob Britten — Media Producer &amp; Creative Technologist" />
-    <meta name="twitter:description" content="React + Remotion pipelines, Playwright QA, Zod schema validation, and programmatic video generation tools." />
-    <meta name="twitter:image" content="https://jacobbritten.com/images/og-share.jpg" />
+    <meta name="twitter:title" content="Projects | Jacob Britten, Video Editor and Motion Designer" />
+    <meta name="twitter:description" content="Video, podcast, motion and real estate work by Jacob Britten, followed by small video and web tools." />
+    <meta name="twitter:image" content="https://jacobbritten.com/images/og-reel-v4.jpg" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2" />
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2" />
     <link
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Instrument+Serif&display=swap"
       rel="stylesheet"
@@ -38,687 +35,352 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+
     <site-nav current="projects"></site-nav>
 
-    <main id="main" class="projects-main">
-      <section class="section">
+    <main id="main">
+      <article class="case">
         <div class="container">
-          <section-label text="Projects"></section-label>
-          <h1 class="projects-title">Production work and the tools around it.</h1>
-          <p class="section-intro projects-intro">
-            Media production systems first, then small focused web tools, then the
-            earlier media and brand work that shaped them.
-          </p>
+          <header class="case-head">
+            <h1 class="case-title">Projects</h1>
+            <p class="case-deck">Video and design work comes first. The tools I’ve built are further down.</p>
+          </header>
 
-          <!-- ── Media production systems ── -->
-          <section class="project-group" aria-labelledby="group-media-systems">
-            <div class="project-group__header">
-              <span class="project-group__type">Media Production</span>
-              <h2 id="group-media-systems" class="project-group__title">Media production systems</h2>
-            </div>
-            <p class="project-group__intro">Podcast, caption, clip, analytics, and workflow tools built from real production problems.</p>
+          <section class="case-section case-section--wide" aria-labelledby="group-media-systems">
+            <h2 id="group-media-systems" class="case-h2">Video and design</h2>
+            <div class="card-grid">
 
-            <div class="project-grid" aria-label="Media production systems">
-              <article class="project-card project-card--feature">
-                <div class="image-frame">
-                  <img src="images/cover-podcast-pipeline.webp" alt="Stylized podcast pipeline cover: an audio waveform feeding into four published clip cards labeled CLIP_01 through CLIP_04 — concept art for the transcript-to-clips render architecture" loading="lazy" decoding="async" />
-                </div>
-                <h3>High Functioning Podcast</h3>
-                <p>
-                  Help produce and engineer the show — booking, editing,
-                  captioning, packaging — and built the transcript-to-clips render
-                  pipeline that's let a two-person team support 100+ episodes and
-                  304K+ lifetime views (and counting).
-                </p>
-                <div class="project-card__actions">
-                  <a href="hf-podcast.html" class="project-card__live">Read case study →</a>
-                  <a href="work/podcast.html">Podcast production lane →</a>
-                </div>
-              </article>
+            <article class="card card--half">
+              <div class="card__media">
+                <img src="images/thumbs/podcast.jpg" alt="High Functioning podcast set: host and guest in yellow chairs with the show logo on the screen behind them" width="1280" height="720" loading="lazy" decoding="async" />
+              </div>
+              <div class="card__body">
+                <p class="card__meta">Podcast, Good Feels</p>
+                <h3>High Functioning podcast</h3>
+                <p>I help produce the show with a two-person team: booking, editing, captions, clips and thumbnails. I also built the tool that turns transcripts into clips.</p>
+                <p class="card__stat">100+ episodes and 304K+ lifetime YouTube views</p>
+                <p class="card__links"><a href="hf-podcast.html">Read the case study</a> <a href="work/podcast.html">How I make a podcast</a></p>
+              </div>
+            </article>
 
-              <article class="project-card project-card--feature">
-                <div class="image-frame">
-                  <img src="images/cover-cutroom.webp" alt="CUTROOM concept cover: a multicam editing timeline with HOST, GUEST, and WIDE camera lanes, cut markers, and an audio waveform — a local podcast editing cockpit" loading="lazy" decoding="async" />
-                </div>
-                <h3>CUTROOM</h3>
-                <p>
-                  A local, AI-assisted multicam podcast editor I'm building. A Python audio
-                  engine reads the separate host/guest tracks and builds an editable
-                  cut-decision timeline; an AI recipe and multicam review refine it; then it
-                  renders rough-cuts and captioned vertical reels with FFmpeg — all on your
-                  machine, no cloud upload.
-                </p>
-                <div class="project-card__actions">
-                  <a href="cutroom.html" class="project-card__live">Read the build →</a>
-                  <span class="project-card__muted">Prototype · in development · local app</span>
-                </div>
-              </article>
+            <article class="card card--half">
+              <div class="card__media">
+                <img src="images/thumbs/shortform.jpg" alt="Two vertical reels side by side: a presenter talking to camera, and animated lab-range bars" width="1280" height="720" loading="lazy" decoding="async" />
+              </div>
+              <div class="card__body">
+                <p class="card__meta">Short-form, Instagram Reels</p>
+                <h3>Two physician-led wellness brands</h3>
+                <p>Props that pop in, callouts, animated lab bars and moving captions. About 10 reels a week, often finished the same day.</p>
+                <p class="card__stat">2.7M plays on the top reel</p>
+                <p class="card__links"><a href="case-studies/ai-pipeline.html">How I make the clips</a></p>
+              </div>
+            </article>
 
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/strictsub-caption.webp" alt="A dark video frame with a clean closed-caption overlay reading 'The journey isn't about the destination. It's about who you become along the way.' with the word 'journey' highlighted in cyan to suggest active word timing" loading="lazy" decoding="async" />
-                </div>
-                <h3>StrictSub</h3>
-                <p>
-                  Upload a reel and get back accurate, broadcast-style subtitles as
-                  SRT or EDL — ready to drop into any timeline or social platform.
-                  The accessibility step most teams skip, automated.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it does</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Upload &amp; transcribe</strong> — drop in a reel and the audio is transcribed in the browser.</li>
-                      <li><strong>Subtitle export</strong> — clean SRT for any social platform, or EDL for non-linear editors.</li>
-                      <li><strong>Word-level timing</strong> — captions track the spoken word so they land cleanly on cuts.</li>
-                      <li><strong>Made for accessibility</strong> — the closing step in a real publish-ready short, built so a one-person team can actually do it.</li>
-                    </ul>
-                    <p>
-                      Closes the accessibility gap that kills short-form workflows: every
-                      reel gets accurate, formatted captions without a manual transcript
-                      pass. Live tool, ready to use.
-                    </p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <a href="https://strictsub.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-card__live">Live Site ↗</a>
-                </div>
-              </article>
+            <article class="card">
+              <div class="card__media">
+                <img src="images/thumbs/genera.jpg" alt="Three vertical music ads: a night drive, a couple with wine, a dancer" width="1280" height="720" loading="lazy" decoding="async" />
+              </div>
+              <div class="card__body">
+                <p class="card__meta">Music ads, Genera Studios</p>
+                <h3>One template, many song ads</h3>
+                <p>One After Effects template system for Reels and Meta ads. Each new song fills in the template.</p>
+                <p class="card__stat">240+ songs and 760+ ad files</p>
+                <p class="card__links"><a href="case-studies/genera-music-ads.html">Read the case study</a></p>
+              </div>
+            </article>
 
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/cover-crop-check.webp" alt="Three platform aspect-ratio frames — 9:16, 1:1, and 16:9 — each with a dashed safe-area inset and a green PASS badge, showing how Crop Check validates layouts across Reels, Instagram, and YouTube" loading="lazy" decoding="async" />
-                </div>
-                <h3>Crop Check QA Utility</h3>
-                <p>
-                  Platform-safe area preview system with deterministic screenshot checks
-                  to catch layout breakage before publishing.
-                </p>
-                <div class="project-card__actions">
-                  <span class="project-card__muted">Source private</span>
-                </div>
-              </article>
+            <article class="card">
+              <div class="card__media">
+                <img src="images/thumbs/arcane.jpg" alt="Chart of how many lands the top 100 commander decks run, with a median of 35" width="1280" height="720" loading="lazy" decoding="async" />
+              </div>
+              <div class="card__body">
+                <p class="card__meta">My channel, Magic: The Gathering</p>
+                <h3>Arcane Broadcast</h3>
+                <p>Explainers built around animated charts. The Solitaire Test is the top video.</p>
+                <p class="card__stat">68K views on The Solitaire Test (Dec 18, 2026)</p>
+                <p class="card__links"><a href="case-studies/solitaire-test.html">Read the case study</a></p>
+              </div>
+            </article>
 
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/genera-reels-ui.webp" alt="Genera-Reels desktop interface showing a campaign builder, validated project payload, selected reel templates, and an active render queue" loading="lazy" decoding="async" />
-                </div>
-                <h3>Genera-Reels Engine</h3>
-                <p>
-                  Template-based short-form video rendering tool that consumes payload
-                  inputs and emits batch reels with repeatable output quality. Now packaged
-                  as a standalone Tauri desktop app — a Rust shell and Python backend that
-                  drive Remotion — so anyone can run it without a terminal or browser tab.
-                </p>
-                <span class="project-card__private">Private Repo</span>
-              </article>
+            <article class="card">
+              <div class="card__media">
+                <img src="images/thumbs/tips.jpg" alt="After Effects with a top-down aerial shot of a house" width="1280" height="720" loading="lazy" decoding="async" />
+              </div>
+              <div class="card__body">
+                <p class="card__meta">My channel, tutorials</p>
+                <h3>Maximum Tips</h3>
+                <p>How-to tutorials, edited so each step is easy to follow.</p>
+                <p class="card__stat">121K and 115K views on the top two</p>
+                <p class="card__links"><a href="case-studies/maximum-tips.html">Read the case study</a></p>
+              </div>
+            </article>
 
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/hf-reels-ui.webp" alt="HF Reels Wizard interface — a four-step wizard (Trend, Match, Reels, Export) with the Match step active, a copy-ready prompt, a pasted matches JSON, and matched episodes ranked by fit score" loading="lazy" decoding="async" />
-                </div>
-                <h3>HF Reels Wizard</h3>
-                <p>
-                  A no-API, copy-paste wizard that turns filmed High Functioning episodes
-                  into short-form reels. A four-step flow — trend, match, reels, export —
-                  hands a chatbot the right context at each step: it matches on a small
-                  episode index first, then loads the full transcript only for the picks,
-                  so a prompt never blows past the limit.
-                </p>
-                <span class="project-card__private">Private Repo</span>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/reel-foundry-ui.webp" alt="YouTube Reel Prompt Foundry interface — a pipeline sidebar (Ingest, Transcript, Reel candidates, Prompts and export) and a list of auto-detected reel candidates with timecodes, transcript snippets, and approve buttons, plus an export bar for schedule.csv, .ics, YouTube sidecars, and an FFmpeg render script" loading="lazy" decoding="async" />
-                </div>
-                <h3>YouTube Reel Prompt Foundry</h3>
-                <p>
-                  A Tauri + Python desktop app that turns long-form video — town meetings,
-                  lectures, sermons, podcasts — into a batch of captioned vertical reels,
-                  with no paid AI keys.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it does</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Local transcript chunking</strong> — auto-detects topic shifts and silence gaps to propose 25–180s reel candidates, or hands a ranking prompt to any chatbot.</li>
-                      <li><strong>Prompt foundry</strong> — emits perfectly formatted content-brief and thumbnail prompts; you paste the response back and it stores against the right reel.</li>
-                      <li><strong>Real exports</strong> — a posting schedule (CSV for Metricool/Buffer, ICS for calendars), YouTube title/description/tag sidecars, and an FFmpeg script that cuts every reel to 9:16 with burnt-in captions.</li>
-                      <li><strong>No API keys</strong> — the mechanical work runs on your machine; you bring whatever chatbot you already have.</li>
-                    </ul>
-                    <p class="project-detail__tech">Tauri · Rust · Python · React · TypeScript · FFmpeg</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <span class="project-card__private">Personal Project</span>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/mediadeck-ui.webp" alt="MediaDeck Local desktop app interface — a dark-themed media library showing project Atlas with categories in the sidebar (Dashboard, Projects, Audio, Graphics, Sequences, Templates), a 4x3 grid of media thumbnails with filenames and dates, and cyan accents on the active state" loading="lazy" decoding="async" />
-                </div>
-                <h3>MediaDeck Local</h3>
-                <p>
-                  An internal media tool for companies to make their own reels and
-                  short-form content automatically — runs in any browser, no install,
-                  drag-in assets and get publish-ready output without opening a
-                  timeline.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it does</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Internal library</strong> — clips, audio, graphics, sequences, and templates organized by project so a team doesn't dig through Drive.</li>
-                      <li><strong>Browser-based</strong> — anyone in the company can spin it up; no Premiere license, no plugin install, no IT ticket.</li>
-                      <li><strong>Automated reels</strong> — pick a template, drop in the brand assets, render to social-ready output.</li>
-                      <li><strong>Local-first</strong> — your media stays on your machine, not in a third-party cloud.</li>
-                    </ul>
-                    <p>
-                      Built as a Tauri desktop app so it feels native but ships small,
-                      runs offline, and respects whatever security posture your company
-                      already has. Personal project.
-                    </p>
-                    <p class="project-detail__tech">Tauri · React · TypeScript</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <span class="project-card__private">Personal Project</span>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/woodworking-poster.jpg" alt="A frame from a Britten Woodworking social reel — a hand-crafted wood piece with the brand's title-card styling" loading="lazy" decoding="async" />
-                </div>
+            <article class="card card--full card--split">
+              <div class="card__media">
+                <img src="images/woodworking-poster.jpg" alt="Frame from a Britten Woodworking video with three photos of finished work and the shop logo" width="1280" height="720" loading="lazy" decoding="async" />
+              </div>
+              <div class="card__body">
+                <p class="card__meta">Social video</p>
                 <h3>Britten Woodworking Reels</h3>
-                <p>
-                  The Remotion engine behind Britten Woodworking's short-form social videos —
-                  branded title cards, lower-thirds, photo carousels, captions, and end cards
-                  defined as code, so a full set of on-brand reels re-renders from one command
-                  when the product or copy changes.
-                </p>
-                <span class="project-card__private">Private Repo</span>
-              </article>
+                <p>Title cards, lower thirds, photo carousels, captions and end cards, all built with code in Remotion. One command remakes the full set when the product or wording changes. The code is private.</p>
+                <p class="card__links"><a href="lab.html#britten-woodworking">Watch the video</a></p>
+              </div>
+            </article>
+            </div>
+          </section>
 
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/hf-analytics-ui.webp" alt="High Functioning Analytics OS dashboard showing podcast KPIs, an audience-retention curve, production brief notes, and episode-level actions" loading="lazy" decoding="async" />
+          <section class="case-section case-section--wide" aria-labelledby="group-earlier-work">
+            <h2 id="group-earlier-work" class="case-h2">Real estate and drone</h2>
+            <div class="card-grid">
+              <article class="card card--full" id="listing-videos">
+                <div class="card__body">
+                  <h3>Lamacchia Realty listing videos</h3>
+                  <p>I delivered 300+ listing videos from 2021 to 2022 and built 30+ After Effects templates for the team. A coworker shot these six. I edited them, corrected the color and added the graphics. Pick a home to watch it on YouTube.</p>
+                  <div class="listing-grid">
+                    <a href="https://www.youtube.com/watch?v=klVEUEh13YY" target="_blank" rel="noopener noreferrer" aria-label="Watch the Delray Beach, FL listing video on YouTube"><img src="images/listing-delray.webp" alt="Canal and boats with an address, bedroom and size strip" width="720" height="405" loading="lazy" decoding="async" /><span>Delray Beach, FL</span></a>
+                    <a href="https://www.youtube.com/watch?v=tNegPhqWpuE" target="_blank" rel="noopener noreferrer" aria-label="Watch the Newton, NH listing video on YouTube"><img src="images/listing-newton.webp" alt="Aerial of a gray house and pool with a details strip" width="720" height="405" loading="lazy" decoding="async" /><span>Newton, NH</span></a>
+                    <a href="https://www.youtube.com/watch?v=m_Fb_gFr7hA" target="_blank" rel="noopener noreferrer" aria-label="Watch the Boxborough, MA listing video on YouTube"><img src="images/listing-boxborough.webp" alt="Snowy aerial with an animated title" width="720" height="405" loading="lazy" decoding="async" /><span>Boxborough, MA</span></a>
+                    <a href="https://www.youtube.com/watch?v=0sPCkhk1LMU" target="_blank" rel="noopener noreferrer" aria-label="Watch the Alton, NH listing video on YouTube"><img src="images/listing-alton.webp" alt="Aerial of a lake home and boathouse" width="720" height="405" loading="lazy" decoding="async" /><span>Alton, NH</span></a>
+                    <a href="https://www.youtube.com/watch?v=6yaSgem5hLs" target="_blank" rel="noopener noreferrer" aria-label="Watch the Stoneham, MA listing video on YouTube"><img src="images/listing-stoneham.webp" alt="Front of a historic gray home" width="720" height="405" loading="lazy" decoding="async" /><span>Stoneham, MA</span></a>
+                    <a href="https://www.youtube.com/watch?v=c5pETiJH7Ek" target="_blank" rel="noopener noreferrer" aria-label="Watch the Millville, MA listing video on YouTube"><img src="images/listing-millville.webp" alt="Aerial of a yellow Victorian home" width="720" height="405" loading="lazy" decoding="async" /><span>Millville, MA</span></a>
+                  </div>
+                  <p class="card__links"><a href="case-studies/lamacchia-templates.html">Read the template case study</a></p>
                 </div>
-                <h3>High Functioning Analytics OS</h3>
-                <p>
-                  Private, meeting-ready analytics dashboard for the High Functioning /
-                  Good Feels team — a decision-ready brief for the host and a deep,
-                  verifiable view for production: KPIs, platform breakdowns, trend watch,
-                  and keyword search across all 80 episode transcripts. React + Recharts,
-                  fully local (no backend, no live APIs).
-                </p>
-                <div class="project-card__actions">
-                  <span class="project-card__muted">Private · internal dashboard</span>
+              </article>
+              <article class="card card--full">
+                <div class="card__body">
+                  <h3>Britten Aerial Services</h3>
+                  <p>Drone photos and real estate video for clients in Massachusetts, shot with an FAA Part 107 license. The work covers listing photos, short aerial tours, and repeat visits for new construction, solar and large lots. I also built the website, with a show reel, portfolio and contact page.</p>
+                  <div class="listing-grid">
+                    <img src="images/aerial-home.webp" alt="Aerial of a New England home with a gray roof and double garage in autumn" width="1600" height="1200" loading="lazy" decoding="async" />
+                    <img src="images/aerial-longview.webp" alt="Aerial of a new housing development with a curved road and woods behind it" width="1600" height="1200" loading="lazy" decoding="async" />
+                    <img src="images/aerial-solar.webp" alt="Aerial of solar panels on a shingled roof" width="1600" height="1200" loading="lazy" decoding="async" />
+                  </div>
+                  <p class="card__links"><a href="https://britten-aerial-services.vercel.app" target="_blank" rel="noopener noreferrer">Visit the site</a></p>
                 </div>
               </article>
             </div>
           </section>
 
-          <!-- ── Useful web tools ── -->
-          <section class="project-group" aria-labelledby="group-web-tools">
-            <div class="project-group__header">
-              <span class="project-group__type">Web Tools</span>
-              <h2 id="group-web-tools" class="project-group__title">Useful web tools</h2>
-            </div>
-            <p class="project-group__intro">Small, focused tools built around clear user problems, search intent, and practical decisions.</p>
-
-            <div class="project-grid" aria-label="Useful web tools">
-              <article class="project-card">
-                <div class="image-frame image-frame--code">
-                  <img src="images/code-quotecheck.png" alt="TypeScript: analyzeQuotes pure function computing bid spread percentage, scope-gap detection, and deterministic risk flags across contractor quotes" loading="lazy" decoding="async" />
-                </div>
-                <h3>QuoteCheck Home</h3>
-                <p>
-                  Helps homeowners compare contractor bids side by side, spot scope items
-                  one quote quietly left out, and generate the exact follow-up questions to
-                  ask each contractor before signing.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it does</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Side-by-side comparison</strong> — line up 2 to 5 contractors' totals, deposits, timelines, and scope in one view.</li>
-                      <li><strong>Scope-gap detection</strong> — flags line items present in one bid but missing or unclear in another (labor, materials, permits, cleanup, warranty).</li>
-                      <li><strong>Risk flags</strong> — surfaces high deposits, very short timelines, wide-spread outliers, and unspecified material quality.</li>
-                      <li><strong>Question generator</strong> — produces a per-contractor list of clarifying questions from the gaps it finds.</li>
-                      <li><strong>Printable report</strong> — a clean print layout to take into a meeting.</li>
-                    </ul>
-                    <p>
-                      Deliberately no AI — every flag is a pure function of the structured
-                      input, so a homeowner can trust the arithmetic. Runs entirely
-                      client-side; nothing leaves the browser. Ships with security headers,
-                      an origin-locked API, and a privacy page.
-                    </p>
-                    <p class="project-detail__tech">Vite · React 19 · TypeScript · Zustand · Zod · Vercel</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <a href="https://quotecheck.homes" target="_blank" rel="noopener noreferrer" class="project-card__live">Live Site ↗</a>
-                  <a href="https://github.com/fuzmaster/quotecheck-home" target="_blank" rel="noopener noreferrer">View Source</a>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame image-frame--code">
-                  <img src="images/code-deposit-letter.png" alt="JavaScript: buildLetter function summing deposit deductions, computing the refund due, and exporting through the browser print engine" loading="lazy" decoding="async" />
-                </div>
-                <h3>DepositLetter</h3>
-                <p>
-                  Helps self-managing landlords generate a professional, itemized security-
-                  deposit deduction letter with the math done correctly — the #1 way landlords
-                  lose small-claims disputes is getting this wrong.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it does</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Itemized deductions</strong> — a dynamic repeater for each damage line item.</li>
-                      <li><strong>Live balance math</strong> — total deducted and refund due update as you type.</li>
-                      <li><strong>Print to PDF</strong> — uses the browser's native print engine via @media print, so there's zero PDF-library weight.</li>
-                      <li><strong>Privacy by design</strong> — letter contents never leave the browser; no accounts, no database.</li>
-                    </ul>
-                    <p>
-                      A deliberately zero-backend build with edge security headers, a strict
-                      CSP, and a published privacy policy. Live at depositletter.com.
-                    </p>
-                    <p class="project-detail__tech">React 19 · Vite · @media print · Vercel</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <a href="https://depositletter.com" target="_blank" rel="noopener noreferrer" class="project-card__live">Live Site ↗</a>
-                  <a href="https://github.com/fuzmaster/deposit-letter" target="_blank" rel="noopener noreferrer">View Source</a>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame image-frame--code">
-                  <img src="images/code-artist-alley.png" alt="TypeScript: calculateBreakEven pure function computing profit per item, break-even units, and required sales per day and hour for an artist alley table" loading="lazy" decoding="async" />
-                </div>
-                <h3>Artist Alley Break-Even Calculator</h3>
-                <p>
-                  Tells anime convention vendors how many prints, charms, stickers, or
-                  commissions they need to sell to cover their table before they profit —
-                  with live sales-per-day and sales-per-hour targets.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it figures out</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Break-even units</strong> — fixed costs divided by profit per item, rounded up.</li>
-                      <li><strong>Pace targets</strong> — the sales per day and per hour that target requires.</li>
-                      <li><strong>Product presets</strong> — Sticker, Charm, Print, and Commission, each editable after selection.</li>
-                      <li><strong>Reality checks</strong> — warns on zero/negative margin and on an unrealistic sales pace.</li>
-                      <li><strong>Share &amp; reuse</strong> — Copy Summary button, large screenshot-friendly result card, and localStorage persistence.</li>
-                    </ul>
-                    <p>
-                      Mobile-first one-page dashboard with a sticky desktop result panel.
-                      All math is client-side with divide-by-zero guards — no backend,
-                      no account, no tracking.
-                    </p>
-                    <p class="project-detail__tech">Vite · React · TypeScript · Tailwind CSS · Vercel</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <a href="https://artist-alley-break-even.vercel.app" target="_blank" rel="noopener noreferrer" class="project-card__live">Live Site ↗</a>
-                  <a href="https://github.com/fuzmaster/artist-alley-break-even" target="_blank" rel="noopener noreferrer">View Source</a>
-                </div>
-              </article>
-
-              <article class="project-card project-card--feature">
-                <div class="image-frame image-frame--code">
-                  <img src="images/code-helix.png" alt="TypeScript: calculateHelix pure function computing effective grade, curve drag, and a plain-English build-risk verdict across model railroad scales" loading="lazy" decoding="async" />
-                </div>
-                <h3>Will My Helix Work?</h3>
-                <p>
-                  A model railroad helix risk checker. It walks five risk dimensions
-                  for any helix design in O, S, HO, N, or Z scale and returns a
-                  plain-English verdict — from Looks Good to High Risk — before you cut wood.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it checks</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Grade</strong> — rise per turn ÷ track length per turn, as a percentage.</li>
-                      <li><strong>Curve drag</strong> — added resistance from constant turning, using John Allen's scale-specific rule of thumb (32/R for HO, scaled per gauge).</li>
-                      <li><strong>Clearance</strong> — the vertical stack of track, roadbed, deck, open air, and safety margin between levels.</li>
-                      <li><strong>Footprint</strong> — outer diameter of the helix and the aisle space needed to reach inside for derailments.</li>
-                      <li><strong>Train type</strong> — heavy steam, long passenger, and small switchers behave differently from generic freight on the same grade.</li>
-                    </ul>
-                    <p>
-                      All math runs in the browser — no server, no database, no account.
-                      Inputs serialize into the URL, so a design shares with a single link.
-                      Verdict thresholds are calibrated against published model railroad
-                      guidance, and the site ships with a glossary, FAQ, gear checklist,
-                      and three worked example builds.
-                    </p>
-                    <p class="project-detail__tech">Next.js 14 App Router · React · TypeScript · Tailwind CSS · Vercel</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <a href="https://will-my-helix-work.vercel.app" target="_blank" rel="noopener noreferrer" class="project-card__live">Live Site ↗</a>
-                  <span class="project-card__private">Private Repo</span>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame image-frame--code">
-                  <img src="images/code-dcc-calculator.png" alt="TypeScript: calcVoltageDrop pure function computing percentage voltage drop over the full copper path and returning a Safe / Acceptable / Borderline / Risky verdict" loading="lazy" decoding="async" />
-                </div>
-                <h3>DCC Bus &amp; Feeder Calculator</h3>
-                <p>
-                  A voltage-drop calculator for model railroaders. Type your scale, bus
-                  wire, and feeder plan and get a Safe / Acceptable / Borderline / Risky
-                  verdict before you solder a single rail. Built after a weekend of chasing
-                  stalls that turned out to be an undersized 16 AWG bus.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it does</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Real voltage-drop math</strong> — standard copper AWG resistance over the full out-and-back electrical path, across eleven inputs.</li>
-                      <li><strong>Risk verdict</strong> — a Safe / Acceptable / Borderline / Risky stamp with a 0–12% drop meter showing where you land.</li>
-                      <li><strong>Live schematic</strong> — thickens whichever leg, bus or feeder, is dominating the drop, so the fix advice maps onto a picture.</li>
-                      <li><strong>Shareable</strong> — every input encodes into the URL, so a whole configuration drops into a forum reply as one link.</li>
-                      <li><strong>Sourced FAQ</strong> — every answer cites NMRA TN-9, DCC Wiki, or Wiring for DCC, with FAQ schema markup for rich results.</li>
-                    </ul>
-                    <p>
-                      Per-scale SEO pages (N, HO, O, G) share one JS bundle for instant
-                      navigation, and it prints to a clean black-and-white workbench
-                      worksheet. Client-side only — no backend, no accounts, no analytics.
-                    </p>
-                    <p class="project-detail__tech">Vite · React · TypeScript · SEO · Vercel</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <a href="https://dcc-bus-feeder-calculator.vercel.app" target="_blank" rel="noopener noreferrer" class="project-card__live">Live Site ↗</a>
-                  <a href="https://github.com/fuzmaster/dcc-bus-feeder-calculator" target="_blank" rel="noopener noreferrer">View Source</a>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame image-frame--code">
-                  <img src="images/code-paint-planner.png" alt="TypeScript: planSupplies function computing per-color paint volume, cost, and a total from a project's mini count" loading="lazy" decoding="async" />
-                </div>
-                <h3>Paint Supply Planner</h3>
-                <p>
-                  Detects the main colors in a reference image, then builds a miniature-
-                  painting supply list — how much of each paint you need and what it costs —
-                  before you buy.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it does</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Color detection</strong> — upload a photo, screenshot, or reference and it pulls out the main colors.</li>
-                      <li><strong>Editable palette</strong> — adjust, add, or remove colors before the list is built; you stay in control.</li>
-                      <li><strong>Supply math</strong> — paint volume and cost per color scaled to how many minis you're painting.</li>
-                      <li><strong>Export</strong> — a clean total and CSV you can take to the store.</li>
-                    </ul>
-                    <p>
-                      A calm, warm-paper tool feel. Runs entirely client-side with your
-                      inputs saved in the browser — no account, no backend.
-                    </p>
-                    <p class="project-detail__tech">Vite · React · TypeScript · localStorage · Vercel</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <a href="https://paint-supply-planner.vercel.app" target="_blank" rel="noopener noreferrer" class="project-card__live">Live Site ↗</a>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame image-frame--code">
-                  <img src="images/code-book-reader.png" alt="Node Express code: a route that streams a comic page from a CBZ archive, with notes on CBR conversion, PDF rendering, and thumbnailing" loading="lazy" decoding="async" />
-                </div>
-                <h3>Self-Hosted Comic &amp; Book Reader</h3>
-                <p>
-                  A self-hosted reading library for comics, manga, PDFs, and EPUBs that runs
-                  on your own machine and streams to any browser on your home network — your
-                  files never leave your device.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it does</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>One library, many formats</strong> — CBR/CBZ comics, image folders, PDFs, and EPUB books in one place.</li>
-                      <li><strong>Comic converter</strong> — turns .cbr and image-folder series into standard CBZ automatically.</li>
-                      <li><strong>Real reader UX</strong> — 3D page-flip, pinch-zoom, right-to-left manga mode, bookmarks, and resume-where-you-left-off.</li>
-                      <li><strong>Read anywhere on your LAN</strong> — open it on your phone over WiFi or a private Tailscale tailnet; installable as an offline PWA.</li>
-                      <li><strong>Hardened</strong> — security headers, optional shared-secret token, rate-limited metadata proxy, generic error messages.</li>
-                    </ul>
-                    <p>
-                      Express server that indexes your files, streams comic pages from CBZ,
-                      renders PDF pages, and generates thumbnails. No cloud, no accounts, no
-                      database. A personal project — runs locally, so there's no public site.
-                    </p>
-                    <p class="project-detail__tech">Node.js · Express · PWA · sharp · pdf-to-img</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <a href="https://github.com/fuzmaster/book-comic-reader" target="_blank" rel="noopener noreferrer">View Source</a>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/cover-twitch-assets.webp" alt="A Twitch scene mockup: large STARTING SOON wordmark with the crashdontfall channel name, plus a follower-alert preview in the corner — the kind of broadcast-ready output the Remotion asset pack renders" loading="lazy" decoding="async" />
-                </div>
-                <h3>Twitch Stream Asset Pack</h3>
-                <p>
-                  A Remotion render pipeline that programmatically generates a full broadcast
-                  kit for a Twitch channel — starting-soon and intermission scenes, animated
-                  follower / sub / raid alerts, a stinger transition, and info panels.
-                </p>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What it renders</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Scenes</strong> — Starting Soon, Intermission, and Offline screens at 1080p.</li>
-                      <li><strong>Alerts</strong> — follower, donation, sub, and raid animations exported with an alpha channel (VP9 / WebM) so they layer cleanly in OBS.</li>
-                      <li><strong>Stinger transition</strong> — a branded wipe between scenes.</li>
-                      <li><strong>Panels</strong> — About, Schedule, Socials, Donate, and Rules stills rendered to PNG.</li>
-                    </ul>
-                    <p>
-                      Every asset is defined as code, so the whole pack re-renders on a single
-                      command when the brand changes. Built for the "crashdontfall" stream as a
-                      personal project — no public site, it outputs video and image files.
-                    </p>
-                    <p class="project-detail__tech">Remotion · React · TypeScript</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <span class="project-card__private">Personal Project</span>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/cover-gutcheck.webp" alt="Gut Check concept cover: a stack of swipe cards with a true/false claim and green-check / red-x swipe affordances and a countdown ring" loading="lazy" decoding="async" />
-                </div>
-                <h3>Gut Check</h3>
-                <p>
-                  A fast, mobile-first swipe-trivia game — read a claim, spot the scam,
-                  and swipe before the timer runs out. Local profiles, streaks, and
-                  achievements, all in the browser with no backend. React, built for fun.
-                </p>
-                <div class="project-card__actions">
-                  <span class="project-card__muted">Local build</span>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/cover-goblin-poker.webp" alt="Goblin Draw Poker concept cover: five playing cards — Ace, King, Queen, Jack, Ten — fanned across a dark background" loading="lazy" decoding="async" />
-                </div>
-                <h3>Goblin Draw Poker</h3>
-                <p>
-                  A retro tavern-themed video-poker mini-game — hold and draw for the best
-                  hand, with confetti payouts and a hand-evaluation test suite. React, built
-                  for fun.
-                </p>
-                <div class="project-card__actions">
-                  <span class="project-card__muted">Local build</span>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame image-frame--code">
-                  <img src="images/code-keep7.png" alt="TypeScript code: normalizeCards function parsing MTG deck list text into typed Card objects" loading="lazy" decoding="async" />
-                </div>
-                <h3>Keep7 Probability Simulator</h3>
-                <p>
-                  Browser-based combinatorial analysis tool for opening-hand consistency
-                  and mulligan decision support.
-                </p>
-                <div class="project-card__actions">
-                  <a href="https://github.com/fuzmaster/keep7" target="_blank" rel="noopener noreferrer">View Source</a>
-                </div>
-              </article>
-
-              <article class="project-card">
-                <div class="image-frame image-frame--code">
-                  <img src="images/code-blackjack.png" alt="TypeScript reducer code: gameReducer with PLAYER_HIT case, state guards, and bust detection" loading="lazy" decoding="async" />
-                </div>
-                <h3>Blackjack State Engine</h3>
-                <p>
-                  Reducer-driven game state machine built to enforce explicit transition
-                  rules and avoid hidden state drift bugs.
-                </p>
-                <div class="project-card__actions">
-                  <span class="project-card__muted">Source private</span>
-                </div>
-              </article>
-            </div>
+          <section class="case-section case-section--wide" aria-labelledby="group-video-tools">
+            <h2 id="group-video-tools" class="case-h2">Video tools I built</h2>
+            <ul class="tool-list">
+            <li class="tool">
+              <h3>CUTROOM</h3>
+              <div>
+                <p>A podcast editor that runs on your computer. It listens to the host and guest tracks, suggests camera cuts you can change, then renders rough cuts and captioned reels.</p>
+                <p class="tool__tech">Electron, React, TypeScript, Python, FFmpeg</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="cutroom.html" aria-label="See how it works: CUTROOM">See how it works</a>
+                <span>Prototype</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>StrictSub</h3>
+              <div>
+                <p>Upload a reel and get captions back as an SRT or EDL file. The timing follows each word, so captions land cleanly on the cuts.</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="https://strictsub.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the tool: StrictSub">Open the tool</a>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Genera-Reels Engine</h3>
+              <div>
+                <p>Fills reel templates with new text and media and renders them in batches. It is now a desktop app, so anyone can run it without a terminal.</p>
+                <p class="tool__tech">Tauri, Rust, Python, Remotion</p>
+              </div>
+              <div class="tool__links">
+                <span>Private code</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>HF Reels Wizard</h3>
+              <div>
+                <p>Helps turn High Functioning episodes into reels in four steps: trend, match, reels, export. It gives a chatbot only the transcripts it needs, so the prompt stays under the limit.</p>
+              </div>
+              <div class="tool__links">
+                <span>Private code</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>YouTube Reel Prompt Foundry</h3>
+              <div>
+                <p>Turns long videos, like town meetings, lectures and podcasts, into captioned vertical reels. It suggests clips of 25 to 180 seconds, then exports a posting schedule, YouTube titles and tags, and a script that cuts every reel. No paid AI keys needed.</p>
+                <p class="tool__tech">Tauri, Rust, Python, React, TypeScript, FFmpeg</p>
+              </div>
+              <div class="tool__links">
+                <span>Personal project</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>MediaDeck Local</h3>
+              <div>
+                <p>A media library that helps a company make its own reels. Clips, audio, graphics and templates are sorted by project. Pick a template, add brand files and render. Files stay on your computer.</p>
+                <p class="tool__tech">Tauri, React, TypeScript</p>
+              </div>
+              <div class="tool__links">
+                <span>Personal project</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Crop Check</h3>
+              <div>
+                <p>Shows the safe area for each platform and takes test screenshots to catch layout problems before you post.</p>
+              </div>
+              <div class="tool__links">
+                <span>Private code</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>High Functioning Analytics OS</h3>
+              <div>
+                <p>A private dashboard for the High Functioning and Good Feels team. It has a short brief for the host and a detailed view for production, with key numbers, trends and keyword search across 80 episode transcripts.</p>
+                <p class="tool__tech">React, Recharts. Runs locally</p>
+              </div>
+              <div class="tool__links">
+                <span>Private, internal</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Twitch Stream Asset Pack</h3>
+              <div>
+                <p>A full set of stream graphics for the crashdontfall channel: start, break and offline screens, follower, donation, sub and raid alerts, a transition and info panels. One command remakes them all when the brand changes.</p>
+                <p class="tool__tech">Remotion, React, TypeScript</p>
+              </div>
+              <div class="tool__links">
+                <span>Personal project</span>
+              </div>
+            </li>
+            </ul>
           </section>
 
-          <!-- ── Older media and brand work ── -->
-          <section class="project-group" aria-labelledby="group-earlier-work">
-            <div class="project-group__header">
-              <span class="project-group__type">Earlier Work</span>
-              <h2 id="group-earlier-work" class="project-group__title">Older media and brand work</h2>
-            </div>
-            <p class="project-group__intro">Drone, real estate, brand, and client work that shaped the production skills behind the current media systems.</p>
-
-            <div class="project-grid" aria-label="Older media and brand work">
-              <article class="project-card listing-card" id="listing-videos">
-                <h3>Lamacchia Realty listing videos</h3>
-                <p>
-                  I delivered 300+ listing videos from 2021 to 2022 and built 30+ After
-                  Effects templates for the team. A coworker shot these six. I edited
-                  them, color corrected them and added the graphics. Pick a home to
-                  watch it on YouTube.
-                </p>
-                <div class="listing-grid">
-                  <a href="https://www.youtube.com/watch?v=klVEUEh13YY" target="_blank" rel="noopener noreferrer" aria-label="Watch the Delray Beach, FL listing video on YouTube"><img src="images/listing-delray.webp" alt="Canal and boats with an address, bedroom and size strip" width="720" height="405" loading="lazy" decoding="async" /><span>Delray Beach, FL</span></a>
-                  <a href="https://www.youtube.com/watch?v=tNegPhqWpuE" target="_blank" rel="noopener noreferrer" aria-label="Watch the Newton, NH listing video on YouTube"><img src="images/listing-newton.webp" alt="Aerial of a gray house and pool with a details strip" width="720" height="405" loading="lazy" decoding="async" /><span>Newton, NH</span></a>
-                  <a href="https://www.youtube.com/watch?v=m_Fb_gFr7hA" target="_blank" rel="noopener noreferrer" aria-label="Watch the Boxborough, MA listing video on YouTube"><img src="images/listing-boxborough.webp" alt="Snowy aerial with an animated title" width="720" height="405" loading="lazy" decoding="async" /><span>Boxborough, MA</span></a>
-                  <a href="https://www.youtube.com/watch?v=0sPCkhk1LMU" target="_blank" rel="noopener noreferrer" aria-label="Watch the Alton, NH listing video on YouTube"><img src="images/listing-alton.webp" alt="Aerial of a lake home and boathouse" width="720" height="405" loading="lazy" decoding="async" /><span>Alton, NH</span></a>
-                  <a href="https://www.youtube.com/watch?v=6yaSgem5hLs" target="_blank" rel="noopener noreferrer" aria-label="Watch the Stoneham, MA listing video on YouTube"><img src="images/listing-stoneham.webp" alt="Front of a historic gray home" width="720" height="405" loading="lazy" decoding="async" /><span>Stoneham, MA</span></a>
-                  <a href="https://www.youtube.com/watch?v=c5pETiJH7Ek" target="_blank" rel="noopener noreferrer" aria-label="Watch the Millville, MA listing video on YouTube"><img src="images/listing-millville.webp" alt="Aerial of a yellow Victorian home" width="720" height="405" loading="lazy" decoding="async" /><span>Millville, MA</span></a>
-                </div>
-              </article>
-              <article class="project-card">
-                <div class="image-frame">
-                  <img src="images/bas-aerial.webp" alt="Aerial real-estate photograph of a contemporary New England home with white trim, gray shingle roof, and a double garage on a wooded lot — captured for Britten Aerial Services" loading="lazy" decoding="async" />
-                </div>
-                <h3>Britten Aerial Services</h3>
-                <p>
-                  FAA-licensed drone photography and real-estate media for clients in
-                  Massachusetts — aerial stills, listing videos, and the full Next.js
-                  site that delivers them. Fast turnaround, repeatable workflow.
-                </p>
-                <div class="aerial-strip" aria-label="Sample aerial work">
-                  <img src="images/aerial-home.webp" alt="Aerial drone photo of a New England home with a gray shingle roof and double garage on a wooded autumn lot" loading="lazy" decoding="async" />
-                  <img src="images/aerial-longview.webp" alt="Aerial drone photo of a Massachusetts property captured for a real-estate listing" loading="lazy" decoding="async" />
-                  <img src="images/aerial-solar.webp" alt="Aerial drone photo of a commercial solar installation captured for marketing and site documentation" loading="lazy" decoding="async" />
-                </div>
-                <details class="project-detail">
-                  <summary class="project-detail__summary">
-                    <span class="project-detail__label-more">What I deliver</span>
-                    <span class="project-detail__label-less">Show less</span>
-                    <svg class="project-detail__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </summary>
-                  <div class="project-detail__body">
-                    <ul class="project-detail__list">
-                      <li><strong>Aerial real-estate photography</strong> — listing stills shot with an FAA-licensed drone, color-corrected and listing-ready the same day.</li>
-                      <li><strong>Development &amp; progress media</strong> — repeat-visit aerials for new construction, solar installs, and large-lot land surveys.</li>
-                      <li><strong>Listing video</strong> — short-form aerial tours edited for MLS and social distribution.</li>
-                      <li><strong>The full client site</strong> — a Next.js 14 site (showreel, portfolio, contact) built around the production work so leads land directly on the deliverables.</li>
-                    </ul>
-                    <p>
-                      Real production credit, real clients, real turnaround. Based in
-                      Peabody, MA — built for the brokers and developers who need
-                      media yesterday, not next week.
-                    </p>
-                    <p class="project-detail__tech">FAA Part 107 · Next.js 14 · Vercel</p>
-                  </div>
-                </details>
-                <div class="project-card__actions">
-                  <a href="https://britten-aerial-services.vercel.app" target="_blank" rel="noopener noreferrer" class="project-card__live">Live Site ↗</a>
-                </div>
-              </article>
-            </div>
+          <section class="case-section case-section--wide" aria-labelledby="group-web-tools">
+            <h2 id="group-web-tools" class="case-h2">Web tools and games</h2>
+            <ul class="tool-list">
+            <li class="tool">
+              <h3>QuoteCheck Home</h3>
+              <div>
+                <p>Helps homeowners compare 2 to 5 contractor bids side by side. It flags missing items, high deposits and very short timelines, then lists questions to ask. It uses plain math, not AI, and nothing leaves your browser.</p>
+                <p class="tool__tech">Vite, React 19, TypeScript, Zustand, Zod, Vercel</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="https://quotecheck.homes" target="_blank" rel="noopener noreferrer" aria-label="Open the tool: QuoteCheck Home">Open the tool</a>
+                <a class="text-link" href="https://github.com/fuzmaster/quotecheck-home" target="_blank" rel="noopener noreferrer" aria-label="View the code: QuoteCheck Home">View the code</a>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>DepositLetter</h3>
+              <div>
+                <p>Helps landlords write an itemized security deposit letter with the math done for them. The total updates as you type, and you can print it or save a PDF. The letter stays in your browser.</p>
+                <p class="tool__tech">React 19, Vite, Vercel</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="https://depositletter.com" target="_blank" rel="noopener noreferrer" aria-label="Open the tool: DepositLetter">Open the tool</a>
+                <a class="text-link" href="https://github.com/fuzmaster/deposit-letter" target="_blank" rel="noopener noreferrer" aria-label="View the code: DepositLetter">View the code</a>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Artist Alley Break-Even Calculator</h3>
+              <div>
+                <p>Tells convention artists how many prints, charms, stickers or commissions they need to sell to cover their table. It shows sales per day and per hour, and warns you if the pace is not realistic.</p>
+                <p class="tool__tech">Vite, React, TypeScript, Tailwind CSS, Vercel</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="https://artist-alley-break-even.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open the tool: Artist Alley Break-Even Calculator">Open the tool</a>
+                <a class="text-link" href="https://github.com/fuzmaster/artist-alley-break-even" target="_blank" rel="noopener noreferrer" aria-label="View the code: Artist Alley Break-Even Calculator">View the code</a>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Will My Helix Work?</h3>
+              <div>
+                <p>Checks a model railroad helix design before you cut wood. It looks at grade, curve drag, clearance, footprint and train type in O, S, HO, N or Z scale, then gives a plain answer from Looks Good to High Risk.</p>
+                <p class="tool__tech">Next.js 14, React, TypeScript, Tailwind CSS, Vercel</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="https://will-my-helix-work.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open the tool: Will My Helix Work?">Open the tool</a>
+                <span>Private code</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>DCC Bus &amp; Feeder Calculator</h3>
+              <div>
+                <p>Works out voltage drop for model railroads before you solder a rail. I built it after a weekend of chasing stalls caused by a 16 AWG bus wire that was too small. It includes a live diagram, a printable sheet and a source for every FAQ answer.</p>
+                <p class="tool__tech">Vite, React, TypeScript, Vercel</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="https://dcc-bus-feeder-calculator.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open the tool: DCC Bus &amp; Feeder Calculator">Open the tool</a>
+                <a class="text-link" href="https://github.com/fuzmaster/dcc-bus-feeder-calculator" target="_blank" rel="noopener noreferrer" aria-label="View the code: DCC Bus &amp; Feeder Calculator">View the code</a>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Paint Supply Planner</h3>
+              <div>
+                <p>Finds the main colors in a photo, then builds a paint list for miniatures with how much you need and what it costs. You can change the colors and export the list.</p>
+                <p class="tool__tech">Vite, React, TypeScript, Vercel</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="https://paint-supply-planner.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open the tool: Paint Supply Planner">Open the tool</a>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Self-Hosted Comic &amp; Book Reader</h3>
+              <div>
+                <p>Keeps comics, manga, PDFs and EPUBs on your own computer and lets you read them in any browser on your home network. It has bookmarks, page flip and right-to-left mode.</p>
+                <p class="tool__tech">Node.js, Express, PWA</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="https://github.com/fuzmaster/book-comic-reader" target="_blank" rel="noopener noreferrer" aria-label="View the code: Self-Hosted Comic &amp; Book Reader">View the code</a>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Keep7 Probability Simulator</h3>
+              <div>
+                <p>Works out how often a Magic deck gives you a good opening hand, and when to mulligan.</p>
+              </div>
+              <div class="tool__links">
+                <a class="text-link" href="https://github.com/fuzmaster/keep7" target="_blank" rel="noopener noreferrer" aria-label="View the code: Keep7 Probability Simulator">View the code</a>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Blackjack State Engine</h3>
+              <div>
+                <p>A blackjack game engine with strict rules for each move, built to avoid hidden bugs.</p>
+              </div>
+              <div class="tool__links">
+                <span>Private code</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Gut Check</h3>
+              <div>
+                <p>A quick swipe trivia game for phones. Read a claim, spot the scam and swipe before time runs out. Built for fun.</p>
+                <p class="tool__tech">React</p>
+              </div>
+              <div class="tool__links">
+                <span>Not online</span>
+              </div>
+            </li>
+            <li class="tool">
+              <h3>Goblin Draw Poker</h3>
+              <div>
+                <p>A video poker game set in a tavern. Hold and draw for the best hand. Built for fun.</p>
+                <p class="tool__tech">React</p>
+              </div>
+              <div class="tool__links">
+                <span>Not online</span>
+              </div>
+            </li>
+            </ul>
           </section>
 
-          <div class="project-support-cta">
-            <p class="project-support-cta__copy">Need someone to run, fix, or scale your media production?</p>
-            <div class="project-support-cta__links">
-              <a href="index.html#contact" class="project-support-cta__btn">Hire me →</a>
-            </div>
+          <div class="case-cta">
+            <a class="btn btn-primary" href="index.html#contact">Contact me</a>
+            <a class="btn btn-secondary" href="case-studies.html">Read the case studies</a>
           </div>
         </div>
-      </section>
+      </article>
     </main>
 
     <site-footer></site-footer>

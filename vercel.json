@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/work", "destination": "/case-studies.html", "permanent": false }
+  ]
+}

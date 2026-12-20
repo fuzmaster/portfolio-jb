@@ -1,3 +1,15 @@
 images/Extra/photostoreview-04.mp4
 
 job-search/
+
+# Private or leftover files: keep them off the public site
+*FireShot*
+images/instagram-420.*
+images/youtube-analytics-422.*
+images/youtube-retention-424.*
+temp_bestview_home.html
+lighthouse-index.json
+portfolio-rewrite.zip
+CONTACT_SETUP.md
+/docs/
+/reel/

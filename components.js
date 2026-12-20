@@ -4,6 +4,7 @@ class SiteNav extends HTMLElement {
 
     const links = [
       { href: '/index.html#work', label: 'Work', key: 'work' },
+      { href: '/case-studies.html', label: 'Case studies', key: 'cases' },
       { href: '/hf-podcast.html', label: 'Podcast', key: 'podcast' },
       { href: '/projects.html', label: 'Projects', key: 'projects' },
       { href: '/about.html', label: 'About', key: 'about' },
@@ -111,6 +112,7 @@ class SiteFooter extends HTMLElement {
           <p>Jacob Britten · Video Editor &amp; Motion Designer · Boston area</p>
           <div class="footer-links">
             <a href="/index.html#work">Work</a>
+            <a href="/case-studies.html">Case studies</a>
             <a href="/hf-podcast.html">Podcast</a>
             <a href="/projects.html">Projects</a>
             <a href="/lab.html">Tools</a>
