@@ -44,6 +44,18 @@
 .cs-card.cs-card--lead { grid-column: 1 / -1; }
 .cs-card--lead a { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; align-items: center; }
 .cs-card--lead h2 { font-size: 52px; line-height: 54px; }
+.cs-more { margin-top: 64px; max-width: 1040px; }
+.cs-more h2, .cs-school-list > h2 { font-family: var(--sans); font-weight: 500; font-size: 18px; line-height: 24px; color: var(--text); margin-bottom: 16px; }
+.cs-gal { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.cs-gal--tall { grid-template-columns: repeat(auto-fit, minmax(160px, 220px)); }
+.cs-flag { display: inline-block; margin-bottom: 16px; padding: 4px 10px; border: 1px solid var(--line-2); border-radius: 999px; font-size: 14px; color: var(--dim); }
+.cs-school { margin-top: 72px; padding-top: 40px; border-top: 1px solid var(--line-2); }
+.cs-school__h { font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 3vw, 42px); line-height: 1.1; color: var(--text); }
+.cs-school .cs-grid { margin-top: 40px; }
+.cs-chart { margin-top: 32px; max-width: 900px; }
+.cs-school-list { margin-top: 72px; padding-top: 40px; border-top: 1px solid var(--line-2); }
+.cs-card__media--chart { align-items: center; padding: 16px; }
+.cs-card__media--chart svg { width: 100%; height: auto; }
 @media (max-width: 1000px) { .cs-card:nth-child(n+6) { grid-column: span 3; } .cs-card:last-child { grid-column: 1 / -1; } .cs-media--has-note { grid-template-columns: 1fr; } .cs-card--lead a { gap: 24px; } .cs-card--lead h2 { font-size: 36px; line-height: 40px; } }
 @media (max-width: 700px) {
   .cs { padding: 40px 0 64px; } .cs .container { padding: 0 20px; }

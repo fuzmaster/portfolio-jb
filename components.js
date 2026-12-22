@@ -118,7 +118,6 @@ class SiteFooter extends HTMLElement {
             <a href="/lab.html">Tools</a>
             <a href="/resume.html">Résumé</a>
             <a href="/background.html">Background</a>
-            <a href="/local-business-content-system.html">Services</a>
             <a href="/index.html#contact">Contact</a>
           </div>
         </div>
